@@ -87,6 +87,7 @@
           <div class="mmetric"><b><span data-count="6">0</span></b><span>Social accounts managed</span></div>
           <div class="mmetric"><b><span data-count="25" data-prefix="EGP ">0</span><i>K</i></b><span>Monthly ad budget planned</span></div>
           <div class="mmetric"><b><span data-count="3">0</span></b><span>Industries served</span></div>
+          <a class="btn btn-primary mmetric-cta" href="#contact">Start a project <span class="arw">→</span></a>
         </div>
         <svg class="spiral" viewBox="0 0 240 240" fill="none" aria-hidden="true">
           <g stroke="#EEE223" stroke-width="2" stroke-linecap="round">
@@ -423,6 +424,7 @@ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)ret
   if(el.classList.contains("reveal"))el.classList.add("in");
   if(el.dataset.count&&!el.dataset.done){el.dataset.done="1";runCount(el)}
   io.unobserve(el)})},{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".reveal").forEach(el=>{const sibs=[...el.parentElement.children].filter(x=>x.classList.contains("reveal"));el.style.setProperty("--i",Math.min(sibs.indexOf(el),5));});
 document.querySelectorAll(".reveal,[data-count]").forEach(el=>io.observe(el));
 document.getElementById("brief").addEventListener("submit",e=>{
   e.preventDefault();const f=e.target;
