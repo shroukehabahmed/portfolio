@@ -3,455 +3,502 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Shrouk Ehab — marketing specialist in Mansoura, Egypt. Strategy, paid campaigns, social media and content.">
 <title>Shrouk Ehab — Marketing Specialist</title>
+<meta name="description" content="Shrouk Ehab, marketing specialist in Mansoura, Egypt. Marketing plans, paid campaigns, social content and reporting for software, e-commerce and mobile app brands.">
+<meta name="theme-color" content="#060607">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#070708; --card:#0E0E10; --white:#fff; --grey:#AEB0B6; --dim:#797B85;
-  --accent:#EEE223; --ink:#131316; --line:#1C1C21;
+  --bg:#060607; --surface:#0C0C0E; --raised:#111114;
+  --line:rgba(255,255,255,.09); --line-strong:rgba(255,255,255,.16);
+  --text:#F4F5F6; --muted:#9BA0A8; --dim:#6C7078;
+  --accent:#EEE223; --ink:#0A0A0B;
+  --max:1180px; --pad:clamp(20px,4.2vw,40px);
+  --sec:clamp(72px,8.5vw,124px);
+  --r:14px;
 }
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--grey);font-family:Inter,system-ui,sans-serif;
-  font-weight:300;font-size:16px;line-height:1.5;letter-spacing:-.16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;
+  font-size:16px;line-height:1.6;font-weight:400;letter-spacing:-.011em;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden}
+img,svg{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1200px,92vw);margin:0 auto}
-.y{color:var(--accent)}
-.w{color:#fff}
+::selection{background:var(--accent);color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.container{width:min(var(--max),100% - (var(--pad) * 2));margin-inline:auto}
+.section{padding-block:var(--sec)}
+.hairline{height:1px;background:var(--line);border:0}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:500;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--dim)}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--accent)}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(38px,5.6vw,76px);letter-spacing:-.035em}
+h2{font-size:clamp(27px,3.4vw,44px);line-height:1.1}
+h3{font-size:19px;letter-spacing:-.02em;line-height:1.3}
+p{color:var(--muted)}
+.lead{font-size:clamp(16px,1.35vw,18px);line-height:1.65;color:var(--muted);max-width:56ch}
+.small{font-size:13px;color:var(--dim)}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;
+  border-radius:999px;font-size:14px;font-weight:500;letter-spacing:-.01em;border:1px solid transparent;
+  cursor:pointer;transition:background .18s ease,border-color .18s ease,transform .18s ease,color .18s ease}
+.btn-primary{background:var(--accent);color:var(--ink);font-weight:600}
+.btn-primary:hover{background:#f6ec55;transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line-strong);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn .arw{transition:transform .18s ease}
+.btn:hover .arw{transform:translateX(3px)}
 /* ---------- nav ---------- */
-.nav{position:sticky;top:0;z-index:60;height:90px;backdrop-filter:blur(14px);
-  background:linear-gradient(to bottom,rgba(7,7,8,.92),rgba(7,7,8,.55))}
-.nav-in{width:min(1200px,92vw);margin:0 auto;height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{font-weight:700;font-size:15px;letter-spacing:2.6px;color:#fff;white-space:nowrap}
-.nav-links{display:flex;gap:38px;align-items:center}
-.nav-links a{font-size:16px;font-weight:500;color:var(--grey);letter-spacing:0;display:flex;align-items:center;gap:6px}
-.nav-links a:hover{color:#fff}
-.caret{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.8}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--accent);color:var(--ink);
-  font-weight:600;font-size:16px;letter-spacing:0;border:0;border-radius:10px;padding:14px 24px;
-  box-shadow:inset 4px 4px 18px rgba(255,255,255,.28),0 0 42px rgba(238,226,35,.28);cursor:pointer}
-.btn:hover{filter:brightness(1.06)}
+.nav{position:fixed;inset:0 0 auto;z-index:80;height:68px;display:flex;align-items:center;
+  background:rgba(6,6,7,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;transition:border-color .2s ease,background .2s ease}
+.nav.scrolled{border-bottom-color:var(--line);background:rgba(6,6,7,.9)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:24px;width:min(var(--max),100% - (var(--pad) * 2));margin-inline:auto}
+.brand{display:flex;flex-direction:column;gap:3px;line-height:1;padding:8px 0}
+.brand b{font-size:14px;font-weight:600;letter-spacing:.16em}
+.brand span{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.nav-links{display:flex;align-items:center;gap:32px}
+.nav-links a{font-size:14px;color:var(--muted);min-height:44px;display:inline-flex;align-items:center;transition:color .15s}
+.nav-links a:hover{color:var(--text)}
+.nav-cta{min-height:44px;padding:0 18px;font-size:13px}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;background:none;border:1px solid var(--line);
+  border-radius:10px;cursor:pointer;color:var(--text)}
+.burger span{display:block;width:18px;height:1.5px;background:currentColor;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:currentColor}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+.sheet{position:fixed;inset:68px 0 0;background:var(--bg);z-index:79;display:none;padding:24px var(--pad) 40px;
+  flex-direction:column;gap:4px;border-top:1px solid var(--line)}
+.sheet.open{display:flex}
+.sheet a{font-size:22px;font-weight:500;letter-spacing:-.02em;padding:16px 0;border-bottom:1px solid var(--line);min-height:56px;
+  display:flex;align-items:center;justify-content:space-between}
+.sheet .btn{margin-top:24px;min-height:52px;font-size:15px}
+@media(max-width:900px){.nav-links,.nav-cta{display:none}.burger{display:flex}}
 /* ---------- hero ---------- */
-.hero{position:relative;overflow:hidden;padding:76px 0 0}
-.hero-bg{position:absolute;inset:-30% -20% auto -20%;height:1500px;pointer-events:none;opacity:.8;
-  background-repeat:no-repeat;background-size:100% auto}
-.hero-bg.l1{animation:drift1 46s ease-in-out infinite alternate}
-.hero-bg.l2{opacity:.4;animation:drift2 62s ease-in-out infinite alternate}
-.hero-bg.l3{opacity:.3;animation:drift3 54s ease-in-out infinite alternate}
-.hero-bg.l4{opacity:.25;animation:drift1 70s ease-in-out infinite alternate-reverse}
-@keyframes drift1{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-2%,3%,0) scale(1.06)}}
-@keyframes drift2{from{transform:translate3d(0,2%,0) scale(1.04)}to{transform:translate3d(2%,-2%,0) scale(1)}}
-@keyframes drift3{from{transform:translate3d(-1%,-1%,0) scale(1)}to{transform:translate3d(1%,2%,0) scale(1.08)}}
+.hero{position:relative;padding-top:calc(68px + clamp(48px,7vw,96px));padding-bottom:clamp(40px,5vw,72px);overflow:hidden}
+.hero-bg{position:absolute;inset:-20% -10% auto;height:820px;pointer-events:none;
+  background:
+    radial-gradient(680px 320px at 22% 18%,rgba(238,226,35,.10),transparent 62%),
+    radial-gradient(560px 320px at 82% 6%,rgba(238,226,35,.05),transparent 66%)}
 .hero-grid{position:absolute;inset:0;pointer-events:none;opacity:.5;
-  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-  background-size:110px 110px;mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 78%)}
-.hero-fade{position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(ellipse at 50% 40%,rgba(7,7,8,.1),rgba(7,7,8,.75) 60%,var(--bg) 88%)}
-.hero-in{position:relative;z-index:2;text-align:center;display:flex;flex-direction:column;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;
-  background:rgba(20,20,23,.8);border:1px solid var(--line);font-size:16px;font-weight:500;color:var(--dim)}
-.badge .dotmark{width:16px;height:12px;border-left:2px solid var(--accent);border-top:2px solid var(--accent);border-right:2px solid var(--accent);border-radius:2px}
-h1{font-size:clamp(30px,3.75vw,54px);line-height:1.2;font-weight:500;letter-spacing:-2.16px;color:#fff;
-  margin-top:44px;max-width:780px}
-.hero-sub{font-size:16px;font-weight:300;color:var(--grey);margin-top:32px;max-width:780px}
-.hero-cta{position:relative;margin-top:40px;display:flex;align-items:center;justify-content:center}
-.arrow-doodle{position:absolute;right:calc(50% + 120px);top:-26px;width:110px;height:110px;opacity:.55}
-/* ---------- chips marquee ---------- */
-.chipsband{margin-top:64px;width:min(1200px,94vw);border:1px solid var(--line);border-radius:999px;
-  background:rgba(14,14,16,.75);overflow:hidden;position:relative;padding:16px 0}
-.chipsband:before,.chipsband:after{content:"";position:absolute;top:0;bottom:0;width:120px;z-index:3;pointer-events:none}
-.chipsband:before{left:0;background:linear-gradient(90deg,#0b0b0d,transparent)}
-.chipsband:after{right:0;background:linear-gradient(270deg,#0b0b0d,transparent)}
-.chips{display:flex;gap:24px;width:max-content;animation:marqX 50.8s linear infinite}
-.chip{white-space:nowrap;padding:12px 24px;border-radius:999px;border:1px solid var(--line);
-  background:#0f0f12;font-size:16px;font-weight:300;color:var(--grey)}
-@keyframes marqX{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-/* ---------- 4 stats ---------- */
-.stats4{width:min(1200px,94vw);margin:34px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative;z-index:4}
-.stat{background:var(--card);border-radius:16px;padding:34px 30px 30px}
-.stat-num{font-family:Manrope,sans-serif;font-size:clamp(34px,3.75vw,54px);line-height:1.3;font-weight:500;color:var(--grey);letter-spacing:0;display:flex;align-items:baseline;gap:2px}
-.stat-num .plus{font-family:Inter,sans-serif;font-size:clamp(24px,2.5vw,36px);font-weight:200;color:var(--accent)}
-.stat-label{font-size:16px;font-weight:500;color:var(--dim);margin-top:14px;letter-spacing:0}
-/* ---------- partners ---------- */
-.partners{padding:76px 0 60px;text-align:center}
-.partners h2{font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff;line-height:1.2}
-.logos{margin-top:96px;overflow:hidden;position:relative}
-.logos:before,.logos:after{content:"";position:absolute;top:0;bottom:0;width:220px;z-index:2;pointer-events:none}
-.logos:before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
-.logos:after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
-.logorow{display:flex;gap:10px;width:max-content;animation:marqX 68.85s linear infinite}
-.logorow img{width:200px;height:96px;object-fit:contain;opacity:.9}
-/* ---------- milestones ---------- */
-.ms{padding:0 0 96px}
-.ms-card{width:min(1220px,94vw);margin:0 auto;background:var(--card);border:1px solid #17171b;border-radius:16px;
-  padding:50px;position:relative;overflow:hidden;min-height:435px}
-.ms-card h2{text-align:center;font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff}
-.ms-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 220px;margin-top:56px;max-width:700px}
-.ms-num{font-family:Manrope,sans-serif;font-size:clamp(24px,2.5vw,36px);font-weight:400;color:#fff;letter-spacing:0}
-.ms-label{font-size:16px;font-weight:300;color:var(--grey);margin-top:8px}
-.ms-card .btn{margin-top:44px;width:250px}
-.spiral{position:absolute;right:56px;top:50%;transform:translateY(-50%);width:362px;height:362px;opacity:.95}
-@media(max-width:900px){.spiral{display:none}.ms-grid{gap:16px 24px}}
-/* ---------- testimonials ---------- */
-.testi{padding:20px 0 110px;text-align:center}
-.testi h2{font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff;margin-bottom:70px}
-.testi-rail{overflow:hidden;position:relative}
-.testi-rail:before,.testi-rail:after{content:"";position:absolute;top:0;bottom:0;width:180px;z-index:2;pointer-events:none}
-.testi-rail:before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
-.testi-rail:after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
-.trow{display:flex;gap:20px;width:max-content;animation:marqX 59.2s linear infinite}
-.tcard{width:400px;flex:0 0 400px;background:linear-gradient(135deg,#131316,#0b0b0d 60%);border:1px solid #17171b;
-  border-radius:16px;padding:34px;text-align:left}
-.quote{position:relative;padding-left:58px;font-size:16px;font-weight:300;color:var(--grey);line-height:1.55}
-.quote:before{content:"\201C";position:absolute;left:0;top:-18px;font-size:64px;line-height:1;color:#3a3a41;font-weight:700}
-.stars{color:var(--accent);letter-spacing:4px;font-size:15px;margin-top:22px}
-.person{display:flex;align-items:center;gap:14px;margin-top:22px}
-.person img{width:80px;height:80px;border-radius:6px;object-fit:cover}
-.person b{display:block;font-size:18px;font-weight:600;color:#fff;letter-spacing:-.18px}
-.person span{display:block;font-size:14px;font-weight:400;color:var(--grey);margin-top:2px;line-height:1.35}
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:96px 96px;
+  mask-image:radial-gradient(120% 70% at 50% 0%,#000 20%,transparent 72%);
+  -webkit-mask-image:radial-gradient(120% 70% at 50% 0%,#000 20%,transparent 72%)}
+.hero-in{position:relative;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.8fr);gap:clamp(32px,5vw,72px);align-items:end}
+.hero h1{margin-top:22px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin-top:24px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero-aside{display:flex;flex-direction:column;gap:0;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01));padding:6px 22px}
+.hero-aside div{padding:18px 0;border-bottom:1px solid var(--line)}
+.hero-aside div:last-child{border-bottom:0}
+.hero-aside dt{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.hero-aside dd{margin-top:6px;font-size:15px;color:var(--text);font-weight:500;line-height:1.4}
+.dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:middle;
+  box-shadow:0 0 0 4px rgba(238,226,35,.14)}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr;align-items:start}.hero-aside{margin-top:8px}}
+/* ---------- marquee ---------- */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;position:relative;
+  padding-block:18px;margin-top:clamp(40px,5vw,64px)}
+.strip::before,.strip::after{content:"";position:absolute;top:0;bottom:0;width:min(160px,18vw);z-index:2;pointer-events:none}
+.strip::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.strip::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.strip-track{display:flex;gap:0;width:max-content;animation:marq 42s linear infinite}
+.strip-track span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding:0 26px;white-space:nowrap;
+  display:flex;align-items:center;gap:26px}
+.strip-track span::after{content:"";width:4px;height:4px;border-radius:50%;background:var(--accent);opacity:.7}
+@keyframes marq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);margin-top:clamp(56px,7vw,88px)}
+.stat{padding:clamp(26px,3vw,38px) 0 clamp(26px,3vw,38px) clamp(0px,2vw,28px);border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-size:clamp(34px,4.2vw,54px);font-weight:600;letter-spacing:-.04em;line-height:1;
+  font-variant-numeric:tabular-nums}
+.stat b i{font-style:normal;color:var(--accent)}
+.stat > span{display:block;margin-top:12px;font-size:13px;color:var(--muted);line-height:1.45;max-width:22ch}
+.stat b span{display:inline;margin:0;font-size:inherit;color:inherit;line-height:1;max-width:none}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0;padding-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}}
+/* ---------- clients ---------- */
+.clients{padding-block:clamp(56px,6.5vw,88px);border-top:1px solid var(--line)}
+.clients-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.logos{margin-top:clamp(28px,3.5vw,44px);overflow:hidden;position:relative}
+.logos::before,.logos::after{content:"";position:absolute;top:0;bottom:0;width:min(120px,14vw);z-index:2;pointer-events:none}
+.logos::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.logos::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.logos-track{display:flex;gap:12px;width:max-content;animation:marq 64s linear infinite}
+.logoitem{width:168px;height:84px;flex:0 0 168px;border-radius:12px;background:#fff;display:flex;align-items:center;
+  justify-content:center;padding:16px;opacity:.92;transition:opacity .2s,transform .2s}
+.logoitem:hover{opacity:1;transform:translateY(-2px)}
+.logoitem img{max-width:100%;max-height:100%;object-fit:contain}
+@media(max-width:760px){.logoitem{width:132px;height:70px;flex-basis:132px;padding:12px}}
+/* ---------- section head ---------- */
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap}
+.shead h2{margin-top:18px;max-width:20ch}
+.shead .lead{margin-top:18px}
 /* ---------- services ---------- */
-.services{padding:110px 0 120px;text-align:center}
-.services h2{font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff}
-.services .sub{max-width:960px;margin:16px auto 0;font-size:16px;color:var(--grey)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;margin-top:64px;text-align:left}
-.card{background:var(--card);border-radius:16px;padding:30px;display:flex;flex-direction:column;min-height:307px;
-  background-image:radial-gradient(circle at 1px 1px,rgba(255,255,255,.06) 1px,transparent 0);background-size:22px 22px}
-.icon{width:52px;height:52px;border-radius:12px;border:1px solid #26262b;display:flex;align-items:center;justify-content:center;
-  background:#111114;margin-bottom:24px}
-.icon svg{width:26px;height:26px;stroke:var(--accent);fill:none;stroke-width:1.4}
-.card h3{font-size:18px;font-weight:600;color:#fff;letter-spacing:0;line-height:1.35}
-.card p{font-size:14px;font-weight:400;color:var(--grey);margin-top:12px;line-height:1.55}
-.more{margin-top:auto;padding-top:26px;font-size:16px;font-weight:400;color:var(--accent);display:flex;align-items:center;gap:10px}
-.more i{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--accent);display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:11px}
-.wide{grid-column:1/-1;min-height:249px}
-@media(max-width:900px){.cards{grid-template-columns:1fr}.tcard{width:300px;flex:0 0 300px}}
-/* ---------- phases ---------- */
-.phases{padding:110px 0 120px;text-align:center}
-.phases h2{font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff}
-.phases .sub{font-size:16px;color:#fff;margin-top:16px}
-.phase{width:min(1200px,94vw);margin:26px auto 0;background:var(--card);border-radius:16px;padding:50px;
-  display:grid;grid-template-columns:400px 1fr;gap:48px;text-align:left}
-.phase-left{position:relative}
-.ghost{font-size:92px;line-height:1;font-weight:700;color:rgba(98,100,108,.2);letter-spacing:0}
-.phase-tag{font-size:36px;font-weight:500;letter-spacing:-1.44px;color:var(--accent);margin-top:-34px}
-.phase-rule{width:190px;height:1px;background:rgba(238,226,35,.5);margin:18px 0 26px}
-.phase-name{font-size:36px;font-weight:500;letter-spacing:-1.44px;color:var(--grey);line-height:1.2}
-.phase-note{font-size:16px;font-weight:300;color:var(--grey);margin-top:8px}
-.step{margin-bottom:34px}
-.step h4{font-size:26px;font-weight:500;letter-spacing:-.26px;color:#fff;line-height:1.3}
-.step ul{list-style:none;margin-top:14px}
-.step li{display:flex;gap:12px;font-size:16px;font-weight:300;color:var(--grey);margin-top:10px;line-height:1.45}
-.tick{flex:0 0 18px;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--accent);position:relative;margin-top:2px}
-.tick:after{content:"";position:absolute;left:5px;top:4px;width:4px;height:7px;border-right:1.5px solid var(--accent);border-bottom:1.5px solid var(--accent);transform:rotate(40deg)}
-@media(max-width:900px){.phase{grid-template-columns:1fr;gap:24px;padding:30px}.ghost{font-size:64px}.phase-tag{font-size:26px;margin-top:-24px}.phase-name{font-size:26px}}
-/* ---------- portfolio ---------- */
-.portfolio{padding:110px 0 0;text-align:center;overflow:hidden}
-.portfolio h2{font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff}
-.gallery{position:relative;height:1548px;margin-top:60px;overflow:hidden;
-  mask-image:linear-gradient(to bottom,transparent,#000 8%,#000 92%,transparent)}
-.gcols{display:flex;gap:10px;justify-content:center;width:max-content;margin:0 auto}
-.gcol{display:flex;flex-direction:column;gap:10px;width:240px;animation:marqY 60s linear infinite}
-.gcol:nth-child(2){animation-duration:52s;animation-direction:reverse}
-.gcol:nth-child(3){animation-duration:68s}
-.gcol:nth-child(4){animation-duration:56s;animation-direction:reverse}
-.gcol:nth-child(5){animation-duration:64s}
-.gcol:nth-child(6){animation-duration:50s;animation-direction:reverse}
-.gcol:nth-child(7){animation-duration:72s}
-.gcol img{width:240px;height:300px;object-fit:cover;border-radius:6px;display:block}
-@keyframes marqY{from{transform:translateY(0)}to{transform:translateY(-50%)}}
-@media(max-width:900px){.gallery{height:900px}.gcol{width:150px}.gcol img{width:150px;height:188px}}
-/* ---------- form ---------- */
-.form{padding:110px 0 100px;text-align:center}
-.form h2{font-size:clamp(24px,2.5vw,36px);font-weight:500;letter-spacing:-1.44px;color:#fff}
-.form .sub{font-size:16px;color:#fff;margin-top:16px}
-.form-card{width:min(1200px,94vw);margin:64px auto 0;background:var(--card);border-radius:16px;padding:56px 80px;position:relative;text-align:left;overflow:hidden}
-.watermark{position:absolute;left:-6px;top:180px;transform:rotate(90deg);transform-origin:left top;
-  font-size:56px;font-weight:700;color:rgba(255,255,255,.05);letter-spacing:2px;white-space:nowrap;pointer-events:none}
-.field{margin-bottom:24px}
-.field label{display:block;font-size:16px;font-weight:300;color:#fff;margin-bottom:12px}
-.field input,.field select{width:100%;height:58px;background:#0a0a0c;border:1px solid #1d1d22;border-radius:10px;
-  color:#fff;font-family:Inter,sans-serif;font-size:15px;font-weight:300;padding:0 20px;outline:none}
-.field input::placeholder{color:#5c6068}
-.field input:focus,.field select:focus{border-color:rgba(238,226,35,.6)}
-.submit{width:100%;height:54px;margin-top:20px;border:0;border-radius:12px;background:var(--accent);color:#070708;
-  font-family:Inter,sans-serif;font-size:18px;font-weight:600;cursor:pointer}
+.services{border-top:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(36px,4.5vw,56px)}
+.card{position:relative;border:1px solid var(--line);border-radius:var(--r);padding:26px;background:var(--surface);
+  display:flex;flex-direction:column;gap:14px;min-height:236px;transition:border-color .2s ease,transform .2s ease,background .2s ease}
+.card:hover{border-color:rgba(238,226,35,.34);transform:translateY(-3px);background:var(--raised)}
+.card .num{font-size:11px;letter-spacing:.18em;color:var(--accent);font-weight:500}
+.card h3{font-size:18px}
+.card p{font-size:14px;line-height:1.6;color:var(--muted)}
+.card .go{margin-top:auto;font-size:13px;color:var(--dim);display:flex;align-items:center;gap:8px;transition:color .2s}
+.card:hover .go{color:var(--accent)}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.cards{grid-template-columns:1fr}.card{min-height:0}}
+/* ---------- process ---------- */
+.process{border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:clamp(36px,4.5vw,56px);border-top:1px solid var(--line)}
+.step{padding:clamp(24px,3vw,34px) clamp(16px,2.4vw,30px) 0 0;border-left:1px solid var(--line)}
+.step:first-child{border-left:0;padding-left:0}
+.step .num{font-size:11px;letter-spacing:.18em;color:var(--accent);font-weight:500}
+.step h3{margin-top:14px;font-size:17px}
+.step p{margin-top:10px;font-size:14px;line-height:1.6}
+@media(max-width:760px){.steps{grid-template-columns:1fr}.step{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:22px}
+  .step:first-child{border-top:0;padding-top:0}}
+/* ---------- experience ---------- */
+.exp{border-top:1px solid var(--line)}
+.roles{margin-top:clamp(36px,4.5vw,56px);border-top:1px solid var(--line)}
+.role{display:grid;grid-template-columns:210px 1fr;gap:clamp(20px,4vw,48px);padding-block:clamp(26px,3.4vw,38px);
+  border-bottom:1px solid var(--line)}
+.role-when{font-size:13px;color:var(--dim);letter-spacing:.02em;padding-top:4px}
+.role-when b{display:block;font-size:13px;color:var(--muted);font-weight:500;margin-bottom:4px;letter-spacing:.02em}
+.role-main h3{font-size:clamp(19px,2.1vw,24px)}
+.role-main .co{color:var(--accent)}
+.role-main .kind{font-size:13px;color:var(--dim);margin-top:6px}
+.role-main ul{list-style:none;margin-top:16px;display:grid;gap:9px}
+.role-main li{position:relative;padding-left:20px;font-size:14.5px;line-height:1.55;color:var(--muted)}
+.role-main li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:1px;background:var(--accent)}
+@media(max-width:760px){.role{grid-template-columns:1fr;gap:12px}}
+/* ---------- work ---------- */
+.work{border-top:1px solid var(--line)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(36px,4.5vw,56px)}
+.slot{aspect-ratio:4/3;border:1px dashed rgba(255,255,255,.16);border-radius:var(--r);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:8px;background:rgba(255,255,255,.012);text-align:center;padding:20px}
+.slot b{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.slot span{font-size:13px;color:var(--dim);max-width:24ch}
+@media(max-width:760px){.slots{grid-template-columns:1fr}}
+/* ---------- contact ---------- */
+.contact{border-top:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.contact h2{margin-top:18px;max-width:16ch}
+.direct{margin-top:34px;display:grid;gap:2px}
+.dlink{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);
+  min-height:56px;transition:color .18s}
+.dlink:first-child{border-top:1px solid var(--line)}
+.dlink span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.dlink b{font-size:15px;font-weight:500;display:flex;align-items:center;gap:10px}
+.dlink:hover b{color:var(--accent)}
+form{display:grid;gap:16px}
+.field{display:grid;gap:8px}
+.field label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);font-weight:500}
+.field input,.field select,.field textarea{width:100%;min-height:48px;background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;color:var(--text);font-family:inherit;font-size:15px;padding:12px 14px;transition:border-color .18s,background .18s}
+.field textarea{min-height:120px;resize:vertical}
+.field input::placeholder,.field textarea::placeholder{color:#5B5F67}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:rgba(238,226,35,.55);background:#0F0F12}
+.form-note{font-size:12px;color:var(--dim);margin-top:2px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
 /* ---------- footer ---------- */
-.footer{padding:0 0 40px}
-.news{width:min(1200px,94vw);margin:0 auto;background:var(--card);border-radius:16px;padding:38px 40px;
-  display:flex;align-items:center;justify-content:space-between;gap:40px}
-.news h3{font-size:26px;font-weight:500;letter-spacing:-.26px;color:#fff}
-.news p{font-size:14px;font-weight:400;color:var(--grey);margin-top:12px;max-width:525px;line-height:1.5}
-.news form{display:flex;align-items:center;gap:0;position:relative;width:520px;max-width:100%}
-.news input{width:100%;height:60px;border-radius:999px;background:#0a0a0c;border:1px solid #1d1d22;color:#fff;
-  font-family:Inter,sans-serif;font-size:15px;padding:0 170px 0 24px;outline:none}
-.news button{position:absolute;right:6px;height:47px;padding:0 22px;border-radius:999px;border:0;background:var(--accent);
-  color:#070708;font-family:Inter,sans-serif;font-size:16px;font-weight:700;cursor:pointer}
-.foot-card{width:min(1200px,94vw);margin:20px auto 0;background:var(--card);border-radius:16px;padding:56px 50px 0;
-  position:relative;overflow:hidden}
-.foot-brand{font-size:22px;font-weight:700;letter-spacing:3px;color:var(--accent)}
-.cols3{display:grid;grid-template-columns:1.1fr 1.1fr 1fr;gap:40px;margin-top:52px}
-.cols3 h4{font-size:18px;font-weight:600;color:#fff;letter-spacing:-.18px}
-.cols3 p,.cols3 a{font-size:16px;font-weight:300;color:var(--grey);display:block;margin-top:14px;line-height:1.45}
-.socials{display:flex;gap:12px;margin-top:22px}
-.socials a{width:26px;height:26px;border-radius:5px;background:#191a1e;display:flex;align-items:center;justify-content:center;color:#c9ccd1;font-size:12px}
-.contact-line{display:flex;gap:10px;align-items:flex-start;font-size:16px;color:var(--grey);margin-top:16px}
-.contact-line svg{flex:0 0 18px;width:18px;height:18px;stroke:var(--grey);fill:none;stroke-width:1.4;margin-top:2px}
-.ghostlogo{font-size:clamp(60px,9vw,130px);font-weight:800;letter-spacing:2px;color:rgba(255,255,255,.04);
-  text-align:center;margin-top:60px;line-height:1;white-space:nowrap}
-.copy{width:min(1200px,94vw);margin:0 auto;text-align:center;font-size:16px;font-weight:300;color:var(--dim);padding:26px 0 0}
-@media(max-width:900px){.news{flex-direction:column;align-items:flex-start}.cols3{grid-template-columns:1fr}.form-card{padding:30px 22px}.watermark{display:none}.stats4{grid-template-columns:1fr 1fr}.nav-links{display:none}}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
+.footer{border-top:1px solid var(--line);padding-block:clamp(44px,5vw,64px) 32px}
+.foot-top{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+.foot-links{display:flex;gap:28px;flex-wrap:wrap}
+.foot-links a{font-size:14px;color:var(--muted);min-height:44px;display:inline-flex;align-items:center}
+.foot-links a:hover{color:var(--text)}
+.foot-bottom{margin-top:clamp(36px,4vw,52px);padding-top:24px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--dim)}
+/* ---------- motion ---------- */
+.reveal{transition:opacity .6s cubic-bezier(.22,.61,.36,1),transform .6s cubic-bezier(.22,.61,.36,1)}
+.js .reveal{opacity:0;transform:translateY(18px)}
+.reveal.in,.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--ink);padding:12px 18px;z-index:100;border-radius:0 0 10px 0}
+.skip:focus{left:0}
 </style>
 </head>
 <body>
-<style>
-.brand{display:flex;flex-direction:column;line-height:1.15;gap:3px}
-.brand small{font-size:9px;letter-spacing:2.2px;color:var(--dim);font-weight:500;text-transform:uppercase}
-.logoitem{width:200px;height:96px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;padding:14px;flex:0 0 200px}
-.logoitem img{max-width:100%;max-height:100%;object-fit:contain}
-.tile{width:240px;height:300px;border-radius:6px;background:linear-gradient(135deg,#15151a,#0d0d10);border:1px solid #23232a;
-  display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;letter-spacing:2px;color:#787d86;text-transform:uppercase}
-.avatar{width:80px;height:80px;border-radius:6px;background:#191a1e;border:1px solid #26262b;display:flex;align-items:center;justify-content:center;
-  font-size:14px;font-weight:600;color:#6b6f77;letter-spacing:1px}
-.field textarea{width:100%;min-height:120px;background:#0a0a0c;border:1px solid #1d1d22;border-radius:10px;color:#fff;
-  font-family:Inter,sans-serif;font-size:15px;font-weight:300;padding:16px 20px;outline:none;resize:vertical}
-.foot-brand small{display:block;font-size:10px;letter-spacing:2.4px;color:var(--dim);font-weight:500;margin-top:8px}
-</style>
-<header class="nav">
+<a class="skip" href="#main">Skip to content</a>
+<script>document.documentElement.classList.add("js")</script>
+<header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="#top"><span>SHROUK EHAB;</span><small>Marketing Specialist</small></a>
-    <nav class="nav-links">
+    <a class="brand" href="#top" aria-label="Shrouk Ehab — home"><b>SHROUK EHAB;</b><span>Marketing Specialist</span></a>
+    <nav class="nav-links" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#experience">Experience</a>
+      <a href="#work">Work</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn" href="#contact">Get in touch</a>
+    <a class="btn btn-primary nav-cta" href="#contact">Start a project</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="sheet"><span></span></button>
   </div>
 </header>
+<div class="sheet" id="sheet">
+  <a href="#services">Services <span>→</span></a>
+  <a href="#experience">Experience <span>→</span></a>
+  <a href="#work">Work <span>→</span></a>
+  <a href="#contact">Contact <span>→</span></a>
+  <a class="btn btn-primary" href="#contact">Start a project</a>
+</div>
 
+<main id="main">
 <section class="hero" id="top">
-  <div class="hero-bg l1" style="background-image:url(bg1.svg)"></div>
-  <div class="hero-bg l2" style="background-image:url(bg2.svg)"></div>
-  <div class="hero-bg l3" style="background-image:url(bg3.svg)"></div>
-  <div class="hero-bg l4" style="background-image:url(bg4.svg)"></div>
-  <div class="hero-grid"></div>
-  <div class="hero-fade"></div>
-  <div class="hero-in wrap">
-    <div class="badge"><span class="dotmark"></span>Marketing Specialist</div>
-    <h1>Marketing specialist, since 2023. <span class="y">Strategy, content and paid campaigns, fully integrated.</span></h1>
-    <p class="hero-sub">Two years across software, e-commerce and mobile apps — marketing plans, paid campaigns, social media and content, with the reporting to back it up.</p>
-    <div class="hero-cta">
-      <img class="arrow-doodle" src="arrow.svg" alt="">
-      <a class="btn" href="#contact">Get in touch</a>
-    </div>
-  </div>
-  <div class="chipsband"><div class="chips" id="chips"></div></div>
-  <div class="stats4">
-    <div class="stat"><div class="stat-num"><span data-count="2">0</span><span class="plus">+</span></div><div class="stat-label">Years of Experience</div></div>
-    <div class="stat"><div class="stat-num"><span data-count="6">0</span><span class="plus"></span></div><div class="stat-label">Social Accounts Managed</div></div>
-    <div class="stat"><div class="stat-num"><span data-count="25" data-prefix="EGP ">0</span><span class="plus">K</span></div><div class="stat-label">Monthly Ad Budget</div></div>
-    <div class="stat"><div class="stat-num"><span data-count="4">0</span><span class="plus"></span></div><div class="stat-label">Roles Held</div></div>
-  </div>
-</section>
-<section class="partners">
-  <h2 class="reveal">Trusted by teams across <span class="y">medical, interiors and e-commerce</span></h2>
-  <div class="logos"><div class="logorow" id="logorow"></div></div>
-</section>
-
-<section class="ms">
-  <div class="ms-card reveal">
-    <h2>2023/2026 <span class="y">Milestones</span></h2>
-    <div class="ms-grid">
-      <div><div class="ms-num" data-count="6">0</div><div class="ms-label">Social media accounts managed</div></div>
-      <div><div class="ms-num" data-count="25" data-prefix="EGP " data-suffix="K">EGP 0K</div><div class="ms-label">Monthly ad budget planned</div></div>
-      <div><div class="ms-num" data-count="3">0</div><div class="ms-label">Industries served</div></div>
-      <div><div class="ms-num" data-count="4">0</div><div class="ms-label">Teams worked with</div></div>
-    </div>
-    <a class="btn" href="#contact">Let's Work Together</a>
-    <img class="spiral" id="spiral" alt="">
-  </div>
-</section>
-
-<section class="testi">
-  <h2 class="reveal">What <span class="y">clients say</span></h2>
-  <div class="testi-rail"><div class="trow" id="trow">
-    <div class="tcard"><div class="quote">Add a client testimonial here — replace this line with their words about working with you.</div><div class="stars">★★★★★</div><div class="person"><div class="avatar">CN</div><div><b>Client name</b><span>Role, company</span></div></div></div>
-    <div class="tcard"><div class="quote">Add a client testimonial here — replace this line with their words about working with you.</div><div class="stars">★★★★★</div><div class="person"><div class="avatar">CN</div><div><b>Client name</b><span>Role, company</span></div></div></div>
-    <div class="tcard"><div class="quote">Add a client testimonial here — replace this line with their words about working with you.</div><div class="stars">★★★★★</div><div class="person"><div class="avatar">CN</div><div><b>Client name</b><span>Role, company</span></div></div></div>
-  </div></div>
-</section>
-<section class="services" id="services">
-  <h2 class="reveal">A marketing partner for <span class="y">your business</span></h2>
-  <p class="sub">From strategy to reporting — here is what I bring to the table to move your brand forward, faster, and more profitably.</p>
-  <div class="cards">
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V9M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Marketing Strategy &amp; Planning</h3><p>Building marketing plans aligned with business objectives.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg></div><h3>Market &amp; Competitor Research</h3><p>Target audience analysis and competitor benchmarking to guide positioning.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 11l16-7v16L3 13z"/><path d="M7 13v6"/></svg></div><h3>Paid Advertising</h3><p>Planning and monitoring paid campaigns in coordination with media buyers.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg></div><h3>Social Media &amp; Content</h3><p>Platform-specific content strategy, creation and account management.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5V3M16 5V3M3 10h18"/></svg></div><h3>Campaign Management</h3><p>End-to-end planning, execution and optimization of digital campaigns.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 4-6 5 8"/><path d="M3 21h18"/></svg></div><h3>Performance Reporting</h3><p>Tracking results, analyzing metrics and identifying opportunities for improvement.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-    <div class="card wide reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Marketing for software, e-commerce and mobile apps</h3><p>Two years of hands-on work across software products, online stores and mobile applications — including content, campaign coordination and reporting for each.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
-  </div>
-</section>
-
-<section class="phases" id="experience">
-  <h2 class="reveal">Two years, <span class="y">four teams.</span></h2>
-  <p class="sub">Software, e-commerce and mobile apps — here is what I did in each.</p>
-  <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">01</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">geexar</div><div class="phase-note">(May 2025 – Present)</div></div>
-    <div class="phase-right">
-      <div class="step"><h4>Marketing Specialist · Full-time</h4><ul>
-        <li><span class="tick"></span>Marketing planning and execution for client accounts, mainly medical and interior design</li>
-        <li><span class="tick"></span>Market, audience and competitor research to shape messaging and positioning</li>
-        <li><span class="tick"></span>Paid campaigns across digital platforms with a monthly budget of EGP 25K</li>
-        <li><span class="tick"></span>Content tailored to each platform and audience, across 6 accounts</li>
-        <li><span class="tick"></span>Campaign analysis turned into concrete improvement actions</li>
-      </ul></div>
-    </div>
-  </div>
-  <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">02</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">TECH.ORG</div><div class="phase-note">(Mar 2025 – Oct 2026)</div></div>
-    <div class="phase-right">
-      <div class="step"><h4>Marketing Specialist · Part-time</h4><ul>
-        <li><span class="tick"></span>Marketing performance reports and results tracked across digital platforms</li>
-        <li><span class="tick"></span>Content created for different digital channels</li>
-        <li><span class="tick"></span>Coordination with media buyers and creative teams to deliver on time</li>
-        <li><span class="tick"></span>Supported marketing for mobile apps, e-commerce platforms and software products</li>
-      </ul></div>
-    </div>
-  </div>
-  <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">03</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">Azzrk</div><div class="phase-note">(2024 – 2025)</div></div>
-    <div class="phase-right">
-      <div class="step"><h4>Social Media · Full-time</h4><ul>
-        <li><span class="tick"></span>Content created and developed for each social platform</li>
-        <li><span class="tick"></span>Account performance and audience engagement monitored</li>
-        <li><span class="tick"></span>Social metrics analyzed to assess content effectiveness</li>
-      </ul></div>
-    </div>
-  </div>
-  <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">04</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">AK Media</div><div class="phase-note">(2023 · Internship)</div></div>
-    <div class="phase-right">
-      <div class="step"><h4>Social Media &amp; Content Intern</h4><ul>
-        <li><span class="tick"></span>Supported social media content creation and development</li>
-        <li><span class="tick"></span>Hands-on experience in content planning and execution</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="portfolio">
-  <h2 class="reveal">Selected <span class="y">work</span></h2>
-  <p class="sub" style="font-size:16px;color:var(--grey);margin-top:16px">Placeholders for now — send the reels, posts and campaigns you want shown here.</p>
-  <div class="gallery"><div class="gcols" id="gcols"></div></div>
-</section>
-<section class="form" id="contact">
-  <h2 class="reveal">Let's build your <span class="y">next campaign</span></h2>
-  <p class="sub">Tell me about the project and I'll come back to you.</p>
-  <div class="form-card reveal">
-    <div class="watermark">Shrouk Ehab</div>
-    <div class="field"><label>Name*</label><input placeholder="Enter your name"></div>
-    <div class="field"><label>Email*</label><input placeholder="Enter your email"></div>
-    <div class="field"><label>Phone</label><input placeholder="+20 1XX XXX XXXX"></div>
-    <div class="field"><label>Company</label><input placeholder="Your company or brand"></div>
-    <div class="field"><label>What do you need?*</label><select><option>Select...</option><option>Marketing Strategy &amp; Planning</option><option>Market &amp; Competitor Research</option><option>Paid Advertising</option><option>Social Media &amp; Content</option><option>Campaign Management</option><option>Performance Reporting</option></select></div>
-    <div class="field"><label>Monthly budget</label><select><option>Select...</option><option>Under EGP 10K</option><option>EGP 10K – 25K</option><option>EGP 25K – 50K</option><option>EGP 50K+</option></select></div>
-    <div class="field"><label>Tell me about the project</label><textarea placeholder="Goals, audience, timing, anything useful"></textarea></div>
-    <button class="submit" type="button">Submit</button>
-  </div>
-</section>
-
-<footer class="footer" id="about">
-  <div class="news">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="container hero-in">
     <div>
-      <h3>Marketing notes, once a month</h3>
-      <p>Campaign breakdowns, content ideas and what is actually working in paid social and search — short, practical, no fluff.</p>
+      <p class="eyebrow">Marketing specialist — Mansoura, Egypt</p>
+      <h1>Marketing that earns its budget.</h1>
+      <p class="lead">I'm Shrouk Ehab. For the past two years I've planned the campaigns, made the content and read the numbers for software, e-commerce and mobile app brands.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Start a project <span class="arw">→</span></a>
+        <a class="btn btn-ghost" href="#experience">See my experience</a>
+      </div>
     </div>
-    <form onsubmit="return false">
-      <input placeholder="Enter your email" aria-label="Email">
-      <button type="submit">Join Newsletter</button>
+    <dl class="hero-aside">
+      <div><dt>Currently</dt><dd><span class="dot"></span>Marketing Specialist at geexar</dd></div>
+      <div><dt>Focus</dt><dd>Paid campaigns, social content, performance reporting</dd></div>
+      <div><dt>Based in</dt><dd>Mansoura, Egypt</dd></div>
+    </dl>
+  </div>
+  <div class="strip" aria-hidden="true"><div class="strip-track" id="strip"></div></div>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><b><span data-count="2">0</span><i>+</i></b><span>Years in digital marketing</span></div>
+      <div class="stat"><b><span data-count="6">0</span></b><span>Social accounts managed</span></div>
+      <div class="stat"><b><span data-count="25" data-prefix="EGP ">0</span><i>K</i></b><span>Monthly ad budget planned</span></div>
+      <div class="stat"><b><span data-count="3">0</span></b><span>Industries served</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="clients" id="clients">
+  <div class="container">
+    <div class="clients-head">
+      <div>
+        <p class="eyebrow">Clients</p>
+        <h2 style="margin-top:18px">Brands I've worked with</h2>
+      </div>
+      <p class="small" style="max-width:34ch">Medical clinics, interior design, e-commerce, logistics and food brands.</p>
+    </div>
+    <div class="logos"><div class="logos-track" id="logos"></div></div>
+  </div>
+</section>
+<section class="section services" id="services">
+  <div class="container">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2>What I actually do</h2>
+      </div>
+      <p class="lead">Six things, done properly — from the plan to the report.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal"><span class="num">01</span><h3>Marketing Strategy &amp; Planning</h3><p>A plan tied to the business goal, not a content calendar for its own sake.</p><a class="go" href="#contact">Talk about it <span>→</span></a></article>
+      <article class="card reveal"><span class="num">02</span><h3>Market &amp; Competitor Research</h3><p>Who you're up against, what they're saying, and where the gap is for you.</p><a class="go" href="#contact">Talk about it <span>→</span></a></article>
+      <article class="card reveal"><span class="num">03</span><h3>Paid Advertising</h3><p>Campaigns planned and monitored with the media buyer, not handed over a wall.</p><a class="go" href="#contact">Talk about it <span>→</span></a></article>
+      <article class="card reveal"><span class="num">04</span><h3>Social Media &amp; Content</h3><p>Content made for each platform, not the same post pushed everywhere.</p><a class="go" href="#contact">Talk about it <span>→</span></a></article>
+      <article class="card reveal"><span class="num">05</span><h3>Campaign Management</h3><p>Brief to launch to optimisation, with one person owning the whole thing.</p><a class="go" href="#contact">Talk about it <span>→</span></a></article>
+      <article class="card reveal"><span class="num">06</span><h3>Performance Reporting</h3><p>What worked, what didn't, and what I'd change next month.</p><a class="go" href="#contact">Talk about it <span>→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<section class="section process">
+  <div class="container">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">How I work</p>
+        <h2>Three steps, no surprises</h2>
+      </div>
+      <p class="lead">You always know what stage we're at and what's coming next.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="num">01</span><h3>Research &amp; plan</h3><p>Audience, competitors and the goal, then a plan with dates and a budget.</p></div>
+      <div class="step reveal"><span class="num">02</span><h3>Build &amp; launch</h3><p>Content produced, campaigns set up with the media buyer, everything shipped on time.</p></div>
+      <div class="step reveal"><span class="num">03</span><h3>Measure &amp; improve</h3><p>Numbers pulled together weekly, read honestly, and the next month adjusted from them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section exp" id="experience">
+  <div class="container">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">Experience</p>
+        <h2>Two years, four teams</h2>
+      </div>
+      <p class="lead">Software, e-commerce and mobile apps — here's what I did in each.</p>
+    </div>
+    <div class="roles">
+      <article class="role reveal">
+        <div class="role-when"><b>May 2025 — Present</b>Full-time</div>
+        <div class="role-main">
+          <h3>Marketing Specialist · <span class="co">geexar</span></h3>
+          <p class="kind">Software company — client accounts in the medical field and interior design</p>
+          <ul>
+            <li>Marketing strategies and plans built around the business objective</li>
+            <li>Market, audience and competitor research shaping messaging and positioning</li>
+            <li>Paid campaigns across digital platforms, on a monthly budget of EGP 25K</li>
+            <li>Content tailored to each platform and audience, across 6 accounts</li>
+            <li>Campaign analysis turned into concrete changes for the next round</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role reveal">
+        <div class="role-when"><b>Mar 2025 — Oct 2026</b>Part-time</div>
+        <div class="role-main">
+          <h3>Marketing Specialist · <span class="co">TECH.ORG</span></h3>
+          <p class="kind">Marketing for mobile apps, e-commerce platforms and software products</p>
+          <ul>
+            <li>Performance reports prepared and results tracked across platforms</li>
+            <li>Content created for different digital channels</li>
+            <li>Coordination with media buyers and creative teams to deliver on time</li>
+            <li>Platform performance monitored and campaign results evaluated</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role reveal">
+        <div class="role-when"><b>2024 — 2025</b>Full-time</div>
+        <div class="role-main">
+          <h3>Social Media · <span class="co">Azzrk</span></h3>
+          <p class="kind">Content and account management across social platforms</p>
+          <ul>
+            <li>Content created and developed for each platform's format</li>
+            <li>Account performance and audience engagement monitored</li>
+            <li>Social metrics analysed to judge what content actually worked</li>
+          </ul>
+        </div>
+      </article>
+      <article class="role reveal">
+        <div class="role-when"><b>2023</b>Internship</div>
+        <div class="role-main">
+          <h3>Social Media &amp; Content Intern · <span class="co">AK Media</span></h3>
+          <p class="kind">First hands-on year in content</p>
+          <ul>
+            <li>Supported social media content creation and development</li>
+            <li>Learned content planning and execution on live accounts</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section work" id="work">
+  <div class="container">
+    <div class="shead">
+      <div>
+        <p class="eyebrow">Work</p>
+        <h2>Selected work</h2>
+      </div>
+      <p class="lead">Case studies are being written up now. Ask me for recent work and I'll send it over the same day.</p>
+    </div>
+    <div class="slots">
+      <div class="slot"><b>Slot 01</b><span>Campaign — the numbers, the creative, the result</span></div>
+      <div class="slot"><b>Slot 02</b><span>Social account — content system and growth</span></div>
+      <div class="slot"><b>Slot 03</b><span>Launch — plan, budget and reporting</span></div>
+    </div>
+    <div style="margin-top:26px"><a class="btn btn-ghost" href="mailto:shroukehab66@gmail.com?subject=Recent%20work">Ask for recent work <span class="arw">→</span></a></div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Contact</p>
+      <h2>Tell me what you're launching.</h2>
+      <p class="lead" style="margin-top:20px">A short brief is enough — the goal, the audience and the timing. I reply within a day.</p>
+      <div class="direct">
+        <a class="dlink" href="mailto:shroukehab66@gmail.com"><span>Email</span><b>shroukehab66@gmail.com <span>↗</span></b></a>
+        <a class="dlink" href="https://linkedin.com/in/shrouk-ehab" target="_blank" rel="noopener"><span>LinkedIn</span><b>/in/shrouk-ehab <span>↗</span></b></a>
+        <a class="dlink" href="https://instagram.com/shrouk____ehab" target="_blank" rel="noopener"><span>Instagram</span><b>@shrouk____ehab <span>↗</span></b></a>
+      </div>
+    </div>
+    <form id="brief" novalidate>
+      <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" placeholder="Name" required></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" placeholder="you@company.com" required></div>
+      <div class="field"><label for="f-co">Company</label><input id="f-co" name="company" placeholder="Company or brand"></div>
+      <div class="field"><label for="f-need">What you need</label>
+        <select id="f-need" name="need">
+          <option>Marketing strategy &amp; planning</option>
+          <option>Market &amp; competitor research</option>
+          <option>Paid advertising</option>
+          <option>Social media &amp; content</option>
+          <option>Campaign management</option>
+          <option>Performance reporting</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="field"><label for="f-msg">The brief</label><textarea id="f-msg" name="message" placeholder="Goal, audience, timing, budget if you have one"></textarea></div>
+      <button class="btn btn-primary" type="submit" style="min-height:52px">Send the brief <span class="arw">→</span></button>
+      <p class="form-note">This opens your email app with everything filled in — nothing is sent until you press send there.</p>
     </form>
   </div>
-  <div class="foot-card">
-    <div class="foot-brand">SHROUK EHAB;<small>Marketing Specialist</small></div>
-    <div class="cols3">
-      <div>
-        <h4>Reach us</h4>
-        <p>Marketing specialist based in Mansoura, Egypt — working across software, e-commerce and mobile apps.</p>
-        <div class="socials">
-          <a href="https://instagram.com/shrouk____ehab" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
-          <a href="https://linkedin.com/in/shrouk-ehab" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-        </div>
-        <div class="contact-line"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:shroukehab66@gmail.com">shroukehab66@gmail.com</a></div>
-        <div class="contact-line"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><a href="https://instagram.com/shrouk____ehab" target="_blank" rel="noopener">@shrouk____ehab</a></div>
-        <div class="contact-line"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Mansoura, Egypt</span></div>
-      </div>
-      <div>
-        <h4>Services</h4>
-        <a href="#services">Marketing Strategy &amp; Planning</a>
-        <a href="#services">Market &amp; Competitor Research</a>
-        <a href="#services">Paid Advertising</a>
-        <a href="#services">Social Media &amp; Content</a>
-        <a href="#services">Campaign Management</a>
-        <a href="#services">Performance Reporting</a>
-      </div>
-      <div>
-        <h4>Resources</h4>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-top">
+      <a class="brand" href="#top"><b>SHROUK EHAB;</b><span>Marketing Specialist — Mansoura, Egypt</span></a>
+      <nav class="foot-links" aria-label="Footer">
+        <a href="#services">Services</a>
         <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+        <a href="#work">Work</a>
+        <a href="mailto:shroukehab66@gmail.com">Email</a>
         <a href="https://linkedin.com/in/shrouk-ehab" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+        <a href="https://instagram.com/shrouk____ehab" target="_blank" rel="noopener">Instagram</a>
+      </nav>
     </div>
-    <div class="ghostlogo">SHROUK EHAB;</div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2026</span> Shrouk Ehab</span>
+      <span>Marketing specialist — Egypt</span>
+    </div>
   </div>
-  <div class="copy">© 2026 Shrouk Ehab. All rights reserved.</div>
 </footer>
 
 <script>
-const CHIPS=["Marketing Strategy & Planning","Market & Competitor Research","Paid Advertising","Social Media & Content","Campaign Management","Performance Reporting"];
+const SKILLS=["Marketing strategy","Competitor research","Paid advertising","Social content","Campaign management","Performance reporting"];
 const LOGOS=["logo-ahmed-antar.png","logo-artfinger.png","logo-athr.png","logo-bily.png","logo-carmap.png","logo-dr-ahmed.png","logo-einstein.png","logo-elite.png","logo-freightorg.png","logo-karam.png","logo-limo.png","logo-ssb-food.png","logo-tamkin.png"];
-const chips=document.getElementById("chips");
-chips.innerHTML=[...CHIPS,...CHIPS,...CHIPS,...CHIPS].map(c=>'<div class="chip">'+c+'</div>').join("");
-const lr=document.getElementById("logorow");
-lr.innerHTML=[...LOGOS,...LOGOS].map(n=>'<div class="logoitem"><img src="'+n+'" alt=""></div>').join("");
-const gc=document.getElementById("gcols");
-gc.innerHTML=[0,1,2,3,4,5,6].map(()=>{
-  let set="";
-  for(let k=0;k<9;k++) set+='<div class="tile">Work image</div>';
-  return '<div class="gcol">'+set+set+'</div>';
-}).join("");
-document.getElementById("spiral").src="data:image/svg+xml;utf8,"+encodeURIComponent(
- '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'+Array.from({length:9},(_,i)=>
- '<circle cx="'+(50+i*0.6)+'" cy="'+(50-i*0.5)+'" r="'+(46-i*5)+'" fill="none" stroke="rgb(236,226,82)" stroke-width="0.9" opacity="'+(0.95-i*0.06)+'"/>').join("")+'</svg>');
-const tr=document.getElementById("trow");
-tr.innerHTML+=tr.innerHTML+tr.innerHTML;
+document.getElementById("strip").innerHTML=[...SKILLS,...SKILLS].map(s=>"<span>"+s+"</span>").join("");
+document.getElementById("logos").innerHTML=[...LOGOS,...LOGOS].map(n=>'<div class="logoitem"><img src="'+n+'" alt="" loading="lazy"></div>').join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+const nav=document.getElementById("nav");
+const onScroll=()=>nav.classList.toggle("scrolled",window.scrollY>8);
+onScroll();addEventListener("scroll",onScroll,{passive:true});
+const burger=document.getElementById("burger"),sheet=document.getElementById("sheet");
+const setMenu=o=>{sheet.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Close menu":"Open menu");document.body.style.overflow=o?"hidden":""};
+burger.addEventListener("click",()=>setMenu(!sheet.classList.contains("open")));
+sheet.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
+addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
 function runCount(el){
-  const target=parseFloat(el.dataset.count||"0");
-  const dec=parseInt(el.dataset.decimals||"0",10);
-  const pre=el.dataset.prefix||"", suf=el.dataset.suffix||"";
-  const start=performance.now(), dur=1200;
-  function tick(t){
-    const p=Math.min(1,(t-start)/dur), e=1-Math.pow(1-p,3);
-    el.textContent=pre+(target*e).toFixed(dec)+suf;
-    if(p<1) requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
+  const t=parseFloat(el.dataset.count||"0"), pre=el.dataset.prefix||"";
+  const start=performance.now(), dur=1100;
+  const step=now=>{const p=Math.min(1,(now-start)/dur), e=1-Math.pow(1-p,3);
+    el.textContent=pre+Math.round(t*e); if(p<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);
 }
-const io=new IntersectionObserver((entries)=>{
-  entries.forEach(en=>{
-    if(!en.isIntersecting) return;
-    const el=en.target;
-    if(el.classList.contains("reveal")) el.classList.add("in");
-    if(el.hasAttribute("data-count")&&!el.dataset.done){el.dataset.done="1";runCount(el);}
-    io.unobserve(el);
-  });
-},{threshold:.25});
-document.querySelectorAll(".reveal, [data-count]").forEach(el=>io.observe(el));
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;
+  if(el.classList.contains("reveal"))el.classList.add("in");
+  if(el.dataset.count&&!el.dataset.done){el.dataset.done="1";runCount(el)}
+  io.unobserve(el)})},{threshold:.2,rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".reveal,[data-count]").forEach(el=>io.observe(el));
+document.getElementById("brief").addEventListener("submit",e=>{
+  e.preventDefault();
+  const f=e.target;
+  const body=["Name: "+(f.name.value||""),"Email: "+(f.email.value||""),"Company: "+(f.company.value||""),
+    "Need: "+f.need.value,"",""+(f.message.value||"")].join("\n");
+  location.href="mailto:shroukehab66@gmail.com?subject="+encodeURIComponent("Project brief — "+(f.name.value||"new enquiry"))+"&body="+encodeURIComponent(body);
+});
 </script>
 </body>
 </html>
