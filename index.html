@@ -477,7 +477,7 @@ form{display:grid;gap:16px}
 const SKILLS=["Marketing strategy","Competitor research","Paid advertising","Social content","Campaign management","Performance reporting"];
 const LOGOS=[["mark-ahmed-antar.png","Ahmed Antar"],["mark-artfinger.png","Artfingers"],["mark-athr.png","Athr"],["mark-bily.png","Bily"],["mark-carmap.png","CarMap"],["mark-dr-ahmed.png","Dr. Ahmed Abdelbadea Clinics"],["mark-einstein.png","Einstein"],["mark-freightorg.png","FreightOrg"],["mark-karam.png","Karam"],["mark-limo.png","Limo"],["mark-ssb-food.png","SSB Food"],["mark-tamkin.png","Tamkin"]];
 document.getElementById("strip").innerHTML=[...SKILLS,...SKILLS].map(s=>"<span>"+s+"</span>").join("");
-document.getElementById("logos").innerHTML=[...LOGOS,...LOGOS].map(l=>'<div class="logoitem"><img src="'+l[0]+'" alt="'+l[1]+'" loading="lazy"></div>').join("");
+document.getElementById("logos").innerHTML=[...LOGOS,...LOGOS].map(l=>'<div class="logoitem"><img src="'+l[0]+'" alt="'+l[1]+'" ></div>').join("");
 document.getElementById("yr").textContent=new Date().getFullYear();
 const nav=document.getElementById("nav");
 const onScroll=()=>nav.classList.toggle("scrolled",window.scrollY>8);
