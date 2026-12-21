@@ -325,8 +325,8 @@ textarea{resize:vertical;min-height:104px}
 .svc-line h3{margin-top:0}
 .svc-line p{margin-top:6px;max-width:74ch}
 .svc-line .learn{margin-top:0;white-space:nowrap}
-.svc-grid .card{display:flex;flex-direction:column}
-.svc-grid .card .learn{margin-top:auto;padding-top:18px}
+.svc-grid .card:not(.svc-line){display:flex;flex-direction:column}
+.svc-grid .card:not(.svc-line) .learn{margin-top:auto;padding-top:18px}
 @media (max-width:980px){
   .wgrid{grid-template-columns:1fr 1fr}
   .svc-line{grid-template-columns:auto 1fr}
