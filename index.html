@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shrouk Ehab — Portfolio</title>
+<meta name="description" content="Shrouk Ehab — marketing specialist in Mansoura, Egypt. Strategy, paid campaigns, social media and content.">
+<title>Shrouk Ehab — Marketing Specialist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
@@ -207,20 +208,31 @@ h1{font-size:clamp(30px,3.75vw,54px);line-height:1.2;font-weight:500;letter-spac
 </style>
 </head>
 <body>
-<!-- NAV -->
+<style>
+.brand{display:flex;flex-direction:column;line-height:1.15;gap:3px}
+.brand small{font-size:9px;letter-spacing:2.2px;color:var(--dim);font-weight:500;text-transform:uppercase}
+.logoitem{width:200px;height:96px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;padding:14px;flex:0 0 200px}
+.logoitem img{max-width:100%;max-height:100%;object-fit:contain}
+.tile{width:240px;height:300px;border-radius:6px;background:linear-gradient(135deg,#15151a,#0d0d10);border:1px solid #23232a;
+  display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;letter-spacing:2px;color:#787d86;text-transform:uppercase}
+.avatar{width:80px;height:80px;border-radius:6px;background:#191a1e;border:1px solid #26262b;display:flex;align-items:center;justify-content:center;
+  font-size:14px;font-weight:600;color:#6b6f77;letter-spacing:1px}
+.field textarea{width:100%;min-height:120px;background:#0a0a0c;border:1px solid #1d1d22;border-radius:10px;color:#fff;
+  font-family:Inter,sans-serif;font-size:15px;font-weight:300;padding:16px 20px;outline:none;resize:vertical}
+.foot-brand small{display:block;font-size:10px;letter-spacing:2.4px;color:var(--dim);font-weight:500;margin-top:8px}
+</style>
 <header class="nav">
   <div class="nav-in">
-    <a class="brand" href="#top">SHROUK EHAB;</a>
+    <a class="brand" href="#top"><span>SHROUK EHAB;</span><small>Marketing Specialist</small></a>
     <nav class="nav-links">
-      <a href="#top">Home</a>
-      <a href="#services">Services <span class="caret"></span></a>
-      <a href="#about">About us</a>
+      <a href="#services">Services</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
     </nav>
     <a class="btn" href="#contact">Get in touch</a>
   </div>
 </header>
 
-<!-- HERO -->
 <section class="hero" id="top">
   <div class="hero-bg l1" style="background-image:url(https://framerusercontent.com/images/TOTFv4oKjRDdcGtE8oOx50B8hA.svg?width=1920&height=1393)"></div>
   <div class="hero-bg l2" style="background-image:url(https://framerusercontent.com/images/koyLAtrIPRvxJJF85ELeU5TGwQ.svg?width=1920&height=1393)"></div>
@@ -229,9 +241,9 @@ h1{font-size:clamp(30px,3.75vw,54px);line-height:1.2;font-weight:500;letter-spac
   <div class="hero-grid"></div>
   <div class="hero-fade"></div>
   <div class="hero-in wrap">
-    <div class="badge"><span class="dotmark"></span>Shrouk Ehab</div>
-    <h1>The performance agency, since 2016. <span class="y">Performance and creative, fully integrated.</span></h1>
-    <p class="hero-sub">Egypt's first ecommerce-specialized agency, built to run performance and creative as one function.</p>
+    <div class="badge"><span class="dotmark"></span>Marketing Specialist</div>
+    <h1>Marketing specialist, since 2023. <span class="y">Strategy, content and paid campaigns, fully integrated.</span></h1>
+    <p class="hero-sub">Two years across software, e-commerce and mobile apps — marketing plans, paid campaigns, social media and content, with the reporting to back it up.</p>
     <div class="hero-cta">
       <img class="arrow-doodle" src="https://framerusercontent.com/images/3ijo0C4TQidf9ARBYIm5tTUZlAw.svg?width=121&height=75" alt="">
       <a class="btn" href="#contact">Get in touch</a>
@@ -239,120 +251,126 @@ h1{font-size:clamp(30px,3.75vw,54px);line-height:1.2;font-weight:500;letter-spac
   </div>
   <div class="chipsband"><div class="chips" id="chips"></div></div>
   <div class="stats4">
-    <div class="stat"><div class="stat-num"><span data-count="500">0</span><span class="plus">+</span></div><div class="stat-label">Completed Projects</div></div>
-    <div class="stat"><div class="stat-num"><span data-count="150">0</span><span class="plus">+</span></div><div class="stat-label">Happy Clients</div></div>
-    <div class="stat"><div class="stat-num"><span data-count="10">0</span><span class="plus">+</span></div><div class="stat-label">Years of Experience</div></div>
-    <div class="stat"><div class="stat-num"><span data-count="100">0</span><span class="plus">%</span></div><div class="stat-label">On-time Delivery</div></div>
+    <div class="stat"><div class="stat-num"><span data-count="2">0</span><span class="plus">+</span></div><div class="stat-label">Years of Experience</div></div>
+    <div class="stat"><div class="stat-num"><span data-count="6">0</span><span class="plus"></span></div><div class="stat-label">Social Accounts Managed</div></div>
+    <div class="stat"><div class="stat-num"><span data-count="25" data-prefix="EGP ">0</span><span class="plus">K</span></div><div class="stat-label">Monthly Ad Budget</div></div>
+    <div class="stat"><div class="stat-num"><span data-count="4">0</span><span class="plus"></span></div><div class="stat-label">Roles Held</div></div>
   </div>
 </section>
-
-<!-- PARTNERS -->
 <section class="partners">
-  <h2 class="reveal">We've partnered with brands across <span class="y">Egypt, MENA, and the US</span></h2>
+  <h2 class="reveal">Trusted by teams across <span class="y">medical, interiors and e-commerce</span></h2>
   <div class="logos"><div class="logorow" id="logorow"></div></div>
 </section>
 
-<!-- MILESTONES -->
 <section class="ms">
   <div class="ms-card reveal">
-    <h2>2022/2026 <span class="y">Milestones</span></h2>
+    <h2>2023/2026 <span class="y">Milestones</span></h2>
     <div class="ms-grid">
-      <div><div class="ms-num" data-count="146" data-prefix="EGP " data-suffix="M+">EGP 0M+</div><div class="ms-label">Ad Spend Managed</div></div>
-      <div><div class="ms-num" data-count="71" data-suffix="+">0+</div><div class="ms-label">Brands Scaled</div></div>
-      <div><div class="ms-num" data-count="0.93" data-decimals="2" data-prefix="EGP " data-suffix="B+">EGP 0.00B+</div><div class="ms-label">Revenue Generated</div></div>
-      <div><div class="ms-num" data-count="6.4" data-decimals="1" data-prefix="+" data-suffix="x">+0.0x</div><div class="ms-label">Average ROAS</div></div>
+      <div><div class="ms-num" data-count="6">0</div><div class="ms-label">Social media accounts managed</div></div>
+      <div><div class="ms-num" data-count="25" data-prefix="EGP " data-suffix="K">EGP 0K</div><div class="ms-label">Monthly ad budget planned</div></div>
+      <div><div class="ms-num" data-count="3">0</div><div class="ms-label">Industries served</div></div>
+      <div><div class="ms-num" data-count="4">0</div><div class="ms-label">Teams worked with</div></div>
     </div>
     <a class="btn" href="#contact">Let's Work Together</a>
     <img class="spiral" id="spiral" alt="">
   </div>
 </section>
-<!-- TESTIMONIALS -->
+
 <section class="testi">
-  <h2 class="reveal">Hear our <span class="y">clients' side</span> of the story</h2>
+  <h2 class="reveal">What <span class="y">clients say</span></h2>
   <div class="testi-rail"><div class="trow" id="trow">
-    <div class="tcard"><div class="quote">We finally feel like we have a performance partner, not just an agency. Everything is data-backed and results-driven.</div><div class="stars">★★★★★</div><div class="person"><img src="https://framerusercontent.com/images/Md1MqtqAi5WqPDsSbXmQBmI078.jpg?width=500&height=500" alt=""><div><b>Islam Samir</b><span>Co-founder &amp; CMO at Flowrista</span></div></div></div>
-    <div class="tcard"><div class="quote">Their creative process is fast, collaborative, and sharp. Our UGC and ads actually perform now.</div><div class="stars">★★★★★</div><div class="person"><img src="https://framerusercontent.com/images/Hspjif7TpxtGTV6ZNRUucgR2h68.jpg?width=500&height=500" alt=""><div><b>Omar Atia</b><span>CEO at ZeroCarb Lyfe</span></div></div></div>
-    <div class="tcard"><div class="quote">The Hive team rebuilt our funnel from scratch — and revenue followed. No fluff, just action.</div><div class="stars">★★★★★</div><div class="person"><img src="https://framerusercontent.com/images/4a4k8kscHMuLkYCgORceEdTRs.jpg?width=500&height=500" alt=""><div><b>Christine Samir</b><span>Marketing Manager at Audio Technology</span></div></div></div>
-    <div class="tcard"><div class="quote">Hive unlocked a level of scale we couldn't crack for months. We saw real growth — not just traffic.</div><div class="stars">★★★★★</div><div class="person"><img src="https://framerusercontent.com/images/SC6Ae2YVLxYxonnkr9NgZTE4Y.jpg?width=500&height=500" alt=""><div><b>Willy</b><span>Founder of Krack'd Snack</span></div></div></div>
-    <div class="tcard"><div class="quote">The Hive team is fast, responsive, and always on top of the numbers.</div><div class="stars">★★★★★</div><div class="person"><img src="https://framerusercontent.com/images/E0c1myDWOOkRDb2Skxliv4mZU.jpg?width=500&height=500" alt=""><div><b>Ahmed Seif</b><span>Marketing Manager at Nazim Coffee</span></div></div></div>
+    <div class="tcard"><div class="quote">Add a client testimonial here — replace this line with their words about working with you.</div><div class="stars">★★★★★</div><div class="person"><div class="avatar">CN</div><div><b>Client name</b><span>Role, company</span></div></div></div>
+    <div class="tcard"><div class="quote">Add a client testimonial here — replace this line with their words about working with you.</div><div class="stars">★★★★★</div><div class="person"><div class="avatar">CN</div><div><b>Client name</b><span>Role, company</span></div></div></div>
+    <div class="tcard"><div class="quote">Add a client testimonial here — replace this line with their words about working with you.</div><div class="stars">★★★★★</div><div class="person"><div class="avatar">CN</div><div><b>Client name</b><span>Role, company</span></div></div></div>
   </div></div>
 </section>
-
-<!-- SERVICES -->
 <section class="services" id="services">
-  <h2 class="reveal">A <span class="y">Full-Stack Growth</span> Squad For Your Business</h2>
-  <p class="sub">Scaling isn't guesswork — it's a system. From strategy to content to optimization, here's what we bring to the table to move your brand forward, faster, and more profitably.</p>
+  <h2 class="reveal">A marketing partner for <span class="y">your business</span></h2>
+  <p class="sub">From strategy to reporting — here is what I bring to the table to move your brand forward, faster, and more profitably.</p>
   <div class="cards">
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.6 11h11.2l2.2-8H6"/></svg></div><h3>Media Buying &amp; Performance Marketing</h3><p>Smart spend, real returns. We plan, launch, and optimize paid media across platforms to drive profitable growth.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></div><h3>Website Development &amp; CRO</h3><p>We build mobile-first eCommerce sites that convert. Using UX design, analytics, and testing, we optimize every step—from product pages to checkout—to increase AOV, reduce drop-offs, and boost sales.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 17h6"/></svg></div><h3>AI Content Creation</h3><p>Speed meets scale. We use cutting-edge AI tools to generate visuals, concepts, and variations that fuel your creative engine — fast.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Email Marketing</h3><p>Turn customers into repeat buyers. We build automated flows and campaigns that drive retention, LTV, and loyalty — without spamming.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></svg></div><h3>Content Production</h3><p>We craft high-quality content tailored for your brand, from polished product videos to premium photography and storytelling visuals. Our end-to-end production service covers everything: location scouting, model casting, equipment, on-site management, and post-production.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
-    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div><h3>Mobile Reels Production</h3><p>Agile. Authentic. Addictive. Our mobile-first Reels production delivers fast, trend-driven video content designed to feel native, not like ads. Perfect for eCommerce brands looking to dominate short-form formats and scale performance with speed and style.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
-    <div class="card wide reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></div><h3>Creative Funnel Creation</h3><p>We help brands build high-performing creative funnels through strategic content, UGC, and performance-driven ads designed to convert at every stage.</p><a class="more" href="#contact">Learn more <i>→</i></a></div>
+    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 20V9M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Marketing Strategy &amp; Planning</h3><p>Building marketing plans aligned with business objectives.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
+    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg></div><h3>Market &amp; Competitor Research</h3><p>Target audience analysis and competitor benchmarking to guide positioning.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
+    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 11l16-7v16L3 13z"/><path d="M7 13v6"/></svg></div><h3>Paid Advertising</h3><p>Planning and monitoring paid campaigns in coordination with media buyers.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
+    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg></div><h3>Social Media &amp; Content</h3><p>Platform-specific content strategy, creation and account management.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
+    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 5V3M16 5V3M3 10h18"/></svg></div><h3>Campaign Management</h3><p>End-to-end planning, execution and optimization of digital campaigns.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
+    <div class="card reveal"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 17l5-6 4 4 4-6 5 8"/><path d="M3 21h18"/></svg></div><h3>Performance Reporting</h3><p>Tracking results, analyzing metrics and identifying opportunities for improvement.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
+    <div class="card wide reveal"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Marketing for software, e-commerce and mobile apps</h3><p>Two years of hands-on work across software products, online stores and mobile applications — including content, campaign coordination and reporting for each.</p><a class="more" href="#contact">Talk about it <i>→</i></a></div>
   </div>
 </section>
-<!-- PHASES -->
-<section class="phases">
-  <h2 class="reveal">From Brief to Live in <span class="y">9 Proven Steps.</span></h2>
-  <p class="sub">Our process keeps projects moving fast — without cutting corners.</p>
+
+<section class="phases" id="experience">
+  <h2 class="reveal">Two years, <span class="y">four teams.</span></h2>
+  <p class="sub">Software, e-commerce and mobile apps — here is what I did in each.</p>
   <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">01</div><div class="phase-tag">Phase</div><div class="phase-rule"></div><div class="phase-name">Audit &amp; Assess</div><div class="phase-note">(Parallel Tracks)</div></div>
+    <div class="phase-left"><div class="ghost">01</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">geexar</div><div class="phase-note">(May 2025 – Present)</div></div>
     <div class="phase-right">
-      <div class="step"><h4>Ad Account Audit</h4><ul><li><span class="tick"></span>Assess structure, efficiency &amp; historical data</li><li><span class="tick"></span>Propose optimized spend plans with clear revenue, CVR, and ROAS goals</li></ul></div>
-      <div class="step"><h4>Online Store Audit</h4><ul><li><span class="tick"></span>Uncover friction points</li><li><span class="tick"></span>Identify conversion gaps &amp; AOV improvement areas</li></ul></div>
-      <div class="step"><h4>Social Media Audit</h4><ul><li><span class="tick"></span>Review digital presence &amp; content performance</li><li><span class="tick"></span>Recommend a tailored content strategy for maximum reach &amp; engagement</li></ul></div>
+      <div class="step"><h4>Marketing Specialist · Full-time</h4><ul>
+        <li><span class="tick"></span>Marketing planning and execution for client accounts, mainly medical and interior design</li>
+        <li><span class="tick"></span>Market, audience and competitor research to shape messaging and positioning</li>
+        <li><span class="tick"></span>Paid campaigns across digital platforms with a monthly budget of EGP 25K</li>
+        <li><span class="tick"></span>Content tailored to each platform and audience, across 6 accounts</li>
+        <li><span class="tick"></span>Campaign analysis turned into concrete improvement actions</li>
+      </ul></div>
     </div>
   </div>
   <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">02</div><div class="phase-tag">Phase</div><div class="phase-rule"></div><div class="phase-name">Build &amp; Execute</div><div class="phase-note">(Parallel Tracks)</div></div>
+    <div class="phase-left"><div class="ghost">02</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">TECH.ORG</div><div class="phase-note">(Mar 2025 – Oct 2026)</div></div>
     <div class="phase-right">
-      <div class="step"><h4>Content Production</h4><ul><li><span class="tick"></span>High-performing content for social media &amp; ads — designed to convert</li></ul></div>
-      <div class="step"><h4>Performance Ads Strategy</h4><ul><li><span class="tick"></span>Omni-channel campaign planning, testing, and scaling</li></ul></div>
-      <div class="step"><h4>Website Revamp</h4><ul><li><span class="tick"></span>CRO-focused enhancements to boost conversion &amp; AOV</li></ul></div>
+      <div class="step"><h4>Marketing Specialist · Part-time</h4><ul>
+        <li><span class="tick"></span>Marketing performance reports and results tracked across digital platforms</li>
+        <li><span class="tick"></span>Content created for different digital channels</li>
+        <li><span class="tick"></span>Coordination with media buyers and creative teams to deliver on time</li>
+        <li><span class="tick"></span>Supported marketing for mobile apps, e-commerce platforms and software products</li>
+      </ul></div>
     </div>
   </div>
   <div class="phase reveal">
-    <div class="phase-left"><div class="ghost">03</div><div class="phase-tag">Phase</div><div class="phase-rule"></div><div class="phase-name">Optimise &amp; Scale</div><div class="phase-note">(Ongoing Growth Cycle)</div></div>
+    <div class="phase-left"><div class="ghost">03</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">Azzrk</div><div class="phase-note">(2024 – 2025)</div></div>
     <div class="phase-right">
-      <div class="step"><h4>Monthly Social Media Calendars</h4><ul><li><span class="tick"></span>Strategic posting with brand goals in mind</li></ul></div>
-      <div class="step"><h4>Performance Ad Creation</h4><ul><li><span class="tick"></span>Fresh creative, iterations, and A/B tests every cycle</li></ul></div>
-      <div class="step"><h4>Weekly Reporting</h4><ul><li><span class="tick"></span>Clear, actionable insights — no fluff, just results</li></ul></div>
+      <div class="step"><h4>Social Media · Full-time</h4><ul>
+        <li><span class="tick"></span>Content created and developed for each social platform</li>
+        <li><span class="tick"></span>Account performance and audience engagement monitored</li>
+        <li><span class="tick"></span>Social metrics analyzed to assess content effectiveness</li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="phase reveal">
+    <div class="phase-left"><div class="ghost">04</div><div class="phase-tag">Role</div><div class="phase-rule"></div><div class="phase-name">AK Media</div><div class="phase-note">(2023 · Internship)</div></div>
+    <div class="phase-right">
+      <div class="step"><h4>Social Media &amp; Content Intern</h4><ul>
+        <li><span class="tick"></span>Supported social media content creation and development</li>
+        <li><span class="tick"></span>Hands-on experience in content planning and execution</li>
+      </ul></div>
     </div>
   </div>
 </section>
 
-<!-- PORTFOLIO -->
 <section class="portfolio">
-  <h2 class="reveal">Creative Built <span class="y">for Conversion</span></h2>
+  <h2 class="reveal">Selected <span class="y">work</span></h2>
+  <p class="sub" style="font-size:16px;color:var(--grey);margin-top:16px">Placeholders for now — send the reels, posts and campaigns you want shown here.</p>
   <div class="gallery"><div class="gcols" id="gcols"></div></div>
 </section>
-
-<!-- FORM -->
 <section class="form" id="contact">
-  <h2 class="reveal">The growth system built for <span class="y">ecommerce brands</span></h2>
-  <p class="sub">Performance and creative, fully integrated - now built for your brand.</p>
+  <h2 class="reveal">Let's build your <span class="y">next campaign</span></h2>
+  <p class="sub">Tell me about the project and I'll come back to you.</p>
   <div class="form-card reveal">
     <div class="watermark">Shrouk Ehab</div>
     <div class="field"><label>Name*</label><input placeholder="Enter your name"></div>
-    <div class="field"><label>Job Title*</label><input placeholder="Write your job title"></div>
-    <div class="field"><label>Website URL*</label><input placeholder="Enter your website url"></div>
     <div class="field"><label>Email*</label><input placeholder="Enter your email"></div>
-    <div class="field"><label>Phone Number*</label><input placeholder="+2 01X XXX XXXX"></div>
-    <div class="field"><label>Service Needed*</label><select><option>Select...</option><option>Media Buying &amp; Performance Marketing</option><option>Website Development &amp; CRO</option><option>AI Content Creation</option><option>Email Marketing</option><option>Content Production</option><option>Mobile Reels Production</option></select></div>
-    <div class="field"><label>How long has your business been operating in the E-Commerce industry?*</label><select><option>Select...</option><option>Less than 1 year</option><option>1 - 3 years</option><option>3 - 5 years</option><option>More than 5 years</option></select></div>
-    <div class="field"><label>What is your average monthly media spending budget (in your local currency)?*</label><select><option>Select...</option><option>Under 20,000</option><option>20,000 - 50,000</option><option>50,000 - 150,000</option><option>150,000+</option></select></div>
-    <div class="field"><label>Budget Amount:*</label><select><option>Select...</option><option>Under $1,000</option><option>$1,000 - $3,000</option><option>$3,000 - $8,000</option><option>$8,000+</option></select></div>
-    <div class="field"><label>What is your current average selling price?*</label><select><option>Select...</option><option>Under 500</option><option>500 - 1,500</option><option>1,500 - 5,000</option><option>5,000+</option></select></div>
+    <div class="field"><label>Phone</label><input placeholder="+20 1XX XXX XXXX"></div>
+    <div class="field"><label>Company</label><input placeholder="Your company or brand"></div>
+    <div class="field"><label>What do you need?*</label><select><option>Select...</option><option>Marketing Strategy &amp; Planning</option><option>Market &amp; Competitor Research</option><option>Paid Advertising</option><option>Social Media &amp; Content</option><option>Campaign Management</option><option>Performance Reporting</option></select></div>
+    <div class="field"><label>Monthly budget</label><select><option>Select...</option><option>Under EGP 10K</option><option>EGP 10K – 25K</option><option>EGP 25K – 50K</option><option>EGP 50K+</option></select></div>
+    <div class="field"><label>Tell me about the project</label><textarea placeholder="Goals, audience, timing, anything useful"></textarea></div>
     <button class="submit" type="button">Submit</button>
   </div>
 </section>
-<!-- FOOTER -->
+
 <footer class="footer" id="about">
   <div class="news">
     <div>
-      <h3>Get access to Ecommerce Growth</h3>
-      <p>Performance marketing trends, ecommerce benchmarks, and strategic recommendations, drawn from real-world campaigns and growth experiments.</p>
+      <h3>Marketing notes, once a month</h3>
+      <p>Campaign breakdowns, content ideas and what is actually working in paid social and search — short, practical, no fluff.</p>
     </div>
     <form onsubmit="return false">
       <input placeholder="Enter your email" aria-label="Email">
@@ -360,32 +378,33 @@ h1{font-size:clamp(30px,3.75vw,54px);line-height:1.2;font-weight:500;letter-spac
     </form>
   </div>
   <div class="foot-card">
-    <div class="foot-brand">SHROUK EHAB;</div>
+    <div class="foot-brand">SHROUK EHAB;<small>Marketing Specialist</small></div>
     <div class="cols3">
       <div>
         <h4>Reach us</h4>
-        <p>Be a part of our community and stay updated with exclusive news.</p>
+        <p>Marketing specialist based in Mansoura, Egypt — working across software, e-commerce and mobile apps.</p>
         <div class="socials">
-          <a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Behance">Bē</a><a href="#" aria-label="YouTube">▶</a>
+          <a href="https://instagram.com/shrouk____ehab" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+          <a href="https://linkedin.com/in/shrouk-ehab" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
         </div>
-        <div class="contact-line"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:shroukehab1052001@gmail.com">shroukehab1052001@gmail.com</a></div>
+        <div class="contact-line"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:shroukehab66@gmail.com">shroukehab66@gmail.com</a></div>
         <div class="contact-line"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><a href="https://instagram.com/shrouk____ehab" target="_blank" rel="noopener">@shrouk____ehab</a></div>
-        <div class="contact-line"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Egypt</span></div>
+        <div class="contact-line"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Mansoura, Egypt</span></div>
       </div>
       <div>
         <h4>Services</h4>
-        <a href="#services">Media Buying &amp; Performance Marketing</a>
-        <a href="#services">Website Development</a>
-        <a href="#services">Email Marketing</a>
-        <a href="#services">Content Production</a>
-        <a href="#services">Mobile Reels Production</a>
-        <a href="#services">AI Content Creation</a>
-        <a href="#services">Creative Funnel Creation</a>
+        <a href="#services">Marketing Strategy &amp; Planning</a>
+        <a href="#services">Market &amp; Competitor Research</a>
+        <a href="#services">Paid Advertising</a>
+        <a href="#services">Social Media &amp; Content</a>
+        <a href="#services">Campaign Management</a>
+        <a href="#services">Performance Reporting</a>
       </div>
       <div>
         <h4>Resources</h4>
-        <a href="#about">About us</a>
-        <a href="#contact">Contact us</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a href="https://linkedin.com/in/shrouk-ehab" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
     <div class="ghostlogo">SHROUK EHAB;</div>
@@ -394,48 +413,31 @@ h1{font-size:clamp(30px,3.75vw,54px);line-height:1.2;font-weight:500;letter-spac
 </footer>
 
 <script>
-const CHIPS=["Media Buying & Performance Marketing","Website Development & CRO","AI Content Creation","Email Marketing","Content Production","Mobile Reels Production"];
-const LOGOS=["ktxBHUkQTEytoMCRaOCv6JLsAy0","73LsZNvFKbDW8oUIXwTtMXH7AY","GdQ8hXKBsAxI8TT41XXu9zcfVA","j5MdyHUpebo3yYOyF55Xmbaqkw","wQ6xiEEHsHmZLBIZY6qm0sR0","2PGdGohGoGu1wvpMys4WIIisE","DG0CPdEKN0qWFJMekfeLy1z4O4","bB6d0CnUkOLyul55KNs1aPbE4","N27xQDk6xrh3JC7s9i81S5ZPD5A","MmLkDxNxncJC6qF1FIm2TjBUk","YfijNLvn53IwCG5vRJFLcn2pc","hyGhnLy5tOvoyxtJ87HUR4eLS0"];
-const GALLERY=[
-"vSVsq0PXpmr5vG5aEyUpzWhdM","bYzTPEl88tVJnBoQktrEVgRoY","0rySWEvs5qTj0l2Z7wiXTyUi2E","OydhgcAWFiBsicGrhCJLTaAcOc",
-"keh4zXkMIwLAy3J3zpTxCm3jfQ","7gi4neAU05tgOXKQ01t8yq0sDk","t6eyJQs6zyMMBJbCQQfw1aktjs","BsZG3775o5XuGGCiLtDaqC3sjQ",
-"UQUiT1CcEVPXBgRQK8QbGEcyb8","3f4hT1Dzz4ZTZEXknCcg2BtSkhY","CjrqkRKIzBKzW3EEaGlK7wZ2JI","zbaMJEzUP4K7OMnB6H3aKpPSEs",
-"WXSrd47CkFfhIRvAfOgZWDp3yg","0tJbXDWkQXtLbotb5hlxvdR1pc","PyOmPasoSJMzDMeb0rSQ9eJU9cg","ODI89NnS3huR9U5tP47rrqRn7o",
-"f8tPyy8XaCxzjXTECWlOiyLuL8","SHHNX5Mb51rG8HvoBydtFbm2VE"];
-const img=n=>"https://framerusercontent.com/images/"+n;
-// chips marquee (two copies)
+const CHIPS=["Marketing Strategy & Planning","Market & Competitor Research","Paid Advertising","Social Media & Content","Campaign Management","Performance Reporting"];
+const LOGOS=["logo-ahmed-antar.png","logo-artfinger.png","logo-athr.png","logo-bily.png","logo-carmap.png","logo-dr-ahmed.png","logo-einstein.png","logo-elite.png","logo-freightorg.png","logo-karam.png","logo-limo.png","logo-ssb-food.png","logo-tamkin.png"];
 const chips=document.getElementById("chips");
 chips.innerHTML=[...CHIPS,...CHIPS,...CHIPS,...CHIPS].map(c=>'<div class="chip">'+c+'</div>').join("");
-// logo marquee
 const lr=document.getElementById("logorow");
-lr.innerHTML=[...LOGOS,...LOGOS,...LOGOS,...LOGOS].map(n=>'<img src="'+img(n)+'.png?scale-down-to=512&width=2251&height=838" alt="">').join("");
-// gallery: 7 columns, each with the list twice for a seamless loop
+lr.innerHTML=[...LOGOS,...LOGOS].map(n=>'<div class="logoitem"><img src="'+n+'" alt=""></div>').join("");
 const gc=document.getElementById("gcols");
-gc.innerHTML=[0,1,2,3,4,5,6].map(i=>{
+gc.innerHTML=[0,1,2,3,4,5,6].map(()=>{
   let set="";
-  for(let k=0;k<GALLERY.length;k++){
-    const n=GALLERY[(i*3+k)%GALLERY.length];
-    set+='<img loading="lazy" src="'+img(n)+'.webp?scale-down-to=512&width=1080&height=1350" alt="">';
-  }
+  for(let k=0;k<9;k++) set+='<div class="tile">Work image</div>';
   return '<div class="gcol">'+set+set+'</div>';
 }).join("");
-// spiral graphic
 document.getElementById("spiral").src="data:image/svg+xml;utf8,"+encodeURIComponent(
  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'+Array.from({length:9},(_,i)=>
  '<circle cx="'+(50+i*0.6)+'" cy="'+(50-i*0.5)+'" r="'+(46-i*5)+'" fill="none" stroke="rgb(236,226,82)" stroke-width="0.9" opacity="'+(0.95-i*0.06)+'"/>').join("")+'</svg>');
-// testimonial rail: duplicate for loop
 const tr=document.getElementById("trow");
-tr.innerHTML+=tr.innerHTML;
-// counters
+tr.innerHTML+=tr.innerHTML+tr.innerHTML;
 function runCount(el){
-  const target=parseFloat(el.dataset.count||el.getAttribute("data-count")||"0");
+  const target=parseFloat(el.dataset.count||"0");
   const dec=parseInt(el.dataset.decimals||"0",10);
   const pre=el.dataset.prefix||"", suf=el.dataset.suffix||"";
   const start=performance.now(), dur=1200;
   function tick(t){
     const p=Math.min(1,(t-start)/dur), e=1-Math.pow(1-p,3);
-    const v=target*e;
-    el.textContent=pre+v.toFixed(dec).replace(/\B(?=(\d{3})+(?!\d))/g,",")+suf;
+    el.textContent=pre+(target*e).toFixed(dec)+suf;
     if(p<1) requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
