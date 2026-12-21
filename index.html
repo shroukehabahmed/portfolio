@@ -488,9 +488,10 @@ function runCount(el){
   const t=parseFloat(el.dataset.count||"0"), pre=el.dataset.prefix||"";
   if(RM){el.textContent=pre+t;return}
   const start=performance.now(), dur=1100;
-  const step=now=>{const p=Math.min(1,(now-start)/dur), e=1-Math.pow(1-p,3);
-    el.textContent=pre+Math.round(t*e); if(p<1)requestAnimationFrame(step)};
-  requestAnimationFrame(step);
+  const set=v=>{el.textContent=pre+v};
+  const step=now=>{const p=Math.min(1,Math.max(0,(now-start)/dur)), e=1-Math.pow(1-p,3);
+    set(Math.round(t*e)); if(p<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);setTimeout(()=>set(t),1500);
 }
 const io=new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)return;const el=en.target;
   if(el.classList.contains("reveal"))el.classList.add("in");
