@@ -133,12 +133,18 @@ p{color:var(--muted)}
 .logos::before,.logos::after{content:"";position:absolute;top:0;bottom:0;width:min(120px,14vw);z-index:2;pointer-events:none}
 .logos::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
 .logos::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
-.logos-track{display:flex;gap:12px;width:max-content;animation:marq 64s linear infinite}
-.logoitem{width:168px;height:84px;flex:0 0 168px;border-radius:12px;background:#fff;display:flex;align-items:center;
-  justify-content:center;padding:16px;opacity:.92;transition:opacity .2s,transform .2s}
-.logoitem:hover{opacity:1;transform:translateY(-2px)}
-.logoitem img{max-width:100%;max-height:100%;object-fit:contain}
-@media(max-width:760px){.logoitem{width:132px;height:70px;flex-basis:132px;padding:12px}}
+.logos-track{display:flex;align-items:center;gap:clamp(40px,5.5vw,84px);width:max-content;animation:marq 64s linear infinite}
+.logoitem{flex:0 0 auto;display:flex;align-items:center;height:40px;opacity:.95;transition:opacity .25s}
+.logoitem:hover{opacity:1}
+.logoitem img{height:100%;width:auto;max-width:190px;object-fit:contain;display:block}
+@media(max-width:760px){.logoitem{height:28px}.logos-track{gap:34px}.logoitem img{max-width:140px}}
+.workcard{display:grid;grid-template-columns:1.35fr .65fr;gap:clamp(28px,4vw,56px);align-items:end;
+  border:1px solid var(--line);border-radius:18px;padding:clamp(26px,3.6vw,44px);
+  background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,0))}
+.workacts{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.worklink{font-size:14px;color:var(--muted);display:inline-flex;align-items:center;gap:8px;transition:color .2s;min-height:44px}
+.worklink:hover{color:var(--ink)}
+@media(max-width:820px){.workcard{grid-template-columns:1fr}.workacts{flex-direction:column;align-items:stretch}.workacts .btn{justify-content:center}}
 /* ---------- section head ---------- */
 .shead{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap}
 .shead h2{margin-top:18px;max-width:20ch}
@@ -398,19 +404,17 @@ form{display:grid;gap:16px}
 </section>
 <section class="section work" id="work">
   <div class="container">
-    <div class="shead">
+    <div class="workcard">
       <div>
         <p class="eyebrow">Work</p>
-        <h2>Selected work</h2>
+        <h2 style="margin-top:18px;max-width:22ch">Recent work, on request.</h2>
+        <p class="lead" style="margin-top:16px;max-width:50ch">The case studies are still being written up. Send me a line and I will reply the same day with recent campaigns: the brief, the numbers and what they did.</p>
       </div>
-      <p class="lead">Case studies are being written up now. Ask me for recent work and I'll send it over the same day.</p>
+      <div class="workacts">
+        <a class="btn btn-primary" href="#contact">Ask for recent work <span class="arw">&#8594;</span></a>
+        <a class="worklink" href="https://www.instagram.com/shrouk____ehab/" target="_blank" rel="noopener">Or see it on Instagram <span class="arw">&#8599;</span></a>
+      </div>
     </div>
-    <div class="slots">
-      <div class="slot"><b>Slot 01</b><span>Campaign — the numbers, the creative, the result</span></div>
-      <div class="slot"><b>Slot 02</b><span>Social account — content system and growth</span></div>
-      <div class="slot"><b>Slot 03</b><span>Launch — plan, budget and reporting</span></div>
-    </div>
-    <div style="margin-top:26px"><a class="btn btn-ghost" href="mailto:shroukehab66@gmail.com?subject=Recent%20work">Ask for recent work <span class="arw">→</span></a></div>
   </div>
 </section>
 
@@ -471,9 +475,9 @@ form{display:grid;gap:16px}
 
 <script>
 const SKILLS=["Marketing strategy","Competitor research","Paid advertising","Social content","Campaign management","Performance reporting"];
-const LOGOS=["logo-ahmed-antar.png","logo-artfinger.png","logo-athr.png","logo-bily.png","logo-carmap.png","logo-dr-ahmed.png","logo-einstein.png","logo-elite.png","logo-freightorg.png","logo-karam.png","logo-limo.png","logo-ssb-food.png","logo-tamkin.png"];
+const LOGOS=[["mark-ahmed-antar.png","Ahmed Antar"],["mark-artfinger.png","Artfingers"],["mark-athr.png","Athr"],["mark-bily.png","Bily"],["mark-carmap.png","CarMap"],["mark-dr-ahmed.png","Dr. Ahmed Abdelbadea Clinics"],["mark-einstein.png","Einstein"],["mark-freightorg.png","FreightOrg"],["mark-karam.png","Karam"],["mark-limo.png","Limo"],["mark-ssb-food.png","SSB Food"],["mark-tamkin.png","Tamkin"]];
 document.getElementById("strip").innerHTML=[...SKILLS,...SKILLS].map(s=>"<span>"+s+"</span>").join("");
-document.getElementById("logos").innerHTML=[...LOGOS,...LOGOS].map(n=>'<div class="logoitem"><img src="'+n+'" alt="" loading="lazy"></div>').join("");
+document.getElementById("logos").innerHTML=[...LOGOS,...LOGOS].map(l=>'<div class="logoitem"><img src="'+l[0]+'" alt="'+l[1]+'" loading="lazy"></div>').join("");
 document.getElementById("yr").textContent=new Date().getFullYear();
 const nav=document.getElementById("nav");
 const onScroll=()=>nav.classList.toggle("scrolled",window.scrollY>8);
