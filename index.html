@@ -74,7 +74,6 @@
   <div class="container">
     <h2>Brands I've worked with across <span class="y">medical, interior design, <span class="nw">e-commerce</span>, logistics and food.</span></h2>
     <div class="logoband"><div class="logos-track" id="logotrack"></div></div>
-    <div class="logos-grid" id="logogrid"></div>
   </div>
 </section>
 
@@ -360,7 +359,7 @@
       </form>
     </div>
     <div class="footer">
-      <div class="ghostmark" aria-hidden="true">SHROUK EHAB;</div>
+      <div class="fbrand">SHROUK EHAB;</div>
       <div class="fcols">
         <div>
           <h4>Reach me</h4>
@@ -392,15 +391,15 @@
         <span>© <span id="yr">2026</span> Shrouk Ehab</span>
         <span>Marketing specialist — Mansoura, Egypt</span>
       </div>
+      <div class="ghostmark" aria-hidden="true">SHROUK EHAB;</div>
     </div>
   </div>
 </footer>
 <script>
 const SKILLS=["Marketing strategy","Competitor research","Paid advertising","Social content","Campaign management","Performance reporting"];
-const LOGOS=[["logo5-ahmed-antar.png","Ahmed Antar"],["logo5-athr.png","Athr"],["logo5-bily.png","Bily"],["logo5-carmap.png","CarMap"],["logo5-freightorg.png","FreightOrg"],["logo5-limo.png","Limo"],["logo5-ssb-food.png","SSB Food"],["logo5-tamkin.png","Tamkin"],["logo5-karam.png","Karam"],["logo5-artfinger.png","Artfingers"],["logo5-einstein.png","Einstein"]];
+const LOGOS=[["logo6-ahmed-antar.png","Ahmed Antar"],["logo6-athr.png","Athr"],["logo6-bily.png","Bily"],["logo6-carmap.png","CarMap"],["logo6-freightorg.png","FreightOrg"],["logo6-limo.png","Limo"],["logo6-ssb-food.png","SSB Food"],["logo6-tamkin.png","Tamkin"],["logo6-karam.png","Karam"],["logo6-artfinger.png","Artfingers"],["logo6-einstein.png","Einstein"],["logo6-elite.png","Elite"]];
 document.getElementById("strip").innerHTML=[...SKILLS,...SKILLS].map(s=>'<span class="chip">'+s+"</span>").join("");
-document.getElementById("logotrack").innerHTML=[...LOGOS,...LOGOS].map(l=>'<div class="logochip"><img src="'+l[0]+'" alt="'+l[1]+'"></div>').join("");
-document.getElementById("logogrid").innerHTML=LOGOS.slice(0,8).map(l=>'<div class="logochip"><img src="'+l[0]+'" alt="'+l[1]+'"></div>').join("");
+document.getElementById("logotrack").innerHTML=[...LOGOS,...LOGOS].map(l=>'<div class="logomark"><img src="'+l[0]+'" alt="'+l[1]+'" loading="lazy"></div>').join("");
 document.getElementById("yr").textContent=new Date().getFullYear();
 const nav=document.getElementById("nav");
 const onScroll=()=>nav.classList.toggle("scrolled",scrollY>8);
