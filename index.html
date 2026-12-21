@@ -74,7 +74,10 @@ p{color:var(--muted)}
 .sheet.open{display:flex}
 .sheet a{font-size:22px;font-weight:500;letter-spacing:-.02em;padding:16px 0;border-bottom:1px solid var(--line);min-height:56px;
   display:flex;align-items:center;justify-content:space-between}
-.sheet .btn{margin-top:24px;min-height:52px;font-size:15px}
+.sheet .btn{margin-top:24px;min-height:52px;font-size:15px;justify-content:center}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
 @media(max-width:900px){.nav-links,.nav-cta{display:none}.burger{display:flex}}
 /* ---------- hero ---------- */
 .hero{position:relative;padding-top:calc(68px + clamp(48px,7vw,96px));padding-bottom:clamp(40px,5vw,72px);overflow:hidden}
@@ -480,8 +483,10 @@ const setMenu=o=>{sheet.classList.toggle("open",o);burger.setAttribute("aria-exp
 burger.addEventListener("click",()=>setMenu(!sheet.classList.contains("open")));
 sheet.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMenu(false)));
 addEventListener("keydown",e=>{if(e.key==="Escape")setMenu(false)});
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function runCount(el){
   const t=parseFloat(el.dataset.count||"0"), pre=el.dataset.prefix||"";
+  if(RM){el.textContent=pre+t;return}
   const start=performance.now(), dur=1100;
   const step=now=>{const p=Math.min(1,(now-start)/dur), e=1-Math.pow(1-p,3);
     el.textContent=pre+Math.round(t*e); if(p<1)requestAnimationFrame(step)};
