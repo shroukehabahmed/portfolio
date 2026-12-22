@@ -336,3 +336,6 @@ textarea{resize:vertical;min-height:104px}
   .wgrid{grid-template-columns:1fr}
   .wtile-cta{grid-column:auto;min-height:170px}
 }
+
+.ftel{display:inline-flex;align-items:center;min-height:36px;margin-top:6px;font-size:14px;color:var(--text);transition:color .18s}
+.ftel:hover{color:var(--accent)}
